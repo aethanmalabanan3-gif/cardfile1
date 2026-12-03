@@ -1,0 +1,1001 @@
+student_id,full_name,program,year_level,gwa,income_bracket,scholarship_status,tuition_balance
+2025-0001,"Christian Paul B. Soriano",BSIS,1,1.56,"PHP 35,001-50,000",None,5000.00
+2025-0002,"Clarisse Faye S. Valdez",BSCRIM,2,1.93,"PHP 20,001-35,000",Eligible,15000.00
+2025-0003,"Daniel Francis M. Navarro",BSTM,3,2.30,"Below PHP 10,000",None,15000.00
+2025-0004,"Hannah Louise E. Alvarez",BSAIS,4,2.67,"PHP 35,001-50,000",None,20000.00
+2025-0005,"Dominic Noel A. Aquino",BSA,1,1.03,"Below PHP 10,000",Approved,0.00
+2025-0006,"Camille Joy R. Mercado",BSE-ENTREP,2,1.40,"PHP 35,001-50,000",None,5000.00
+2025-0007,"Paolo Enrico L. Mendoza",BSIS,3,1.77,"PHP 20,001-35,000",Pending,20000.00
+2025-0008,"Alyssa Bianca D. Magbanua",BSCRIM,4,2.14,"Below PHP 10,000",Eligible,5000.00
+2025-0009,"Adrian Marco V. Aguilar",BSTM,1,2.51,"PHP 35,001-50,000",None,20000.00
+2025-0010,"Rhea Camille P. Torres",BSAIS,2,2.88,"PHP 10,000-20,000",None,0.00
+2025-0011,"Juan Miguel G. Cabrera",BSA,3,1.24,"PHP 35,001-50,000",None,5000.00
+2025-0012,"Trisha Mae C. Fernandez",BSE-ENTREP,4,1.61,"PHP 10,000-20,000",Approved,0.00
+2025-0013,"Nathaniel Jose T. Manalo",BSIS,1,1.98,"Below PHP 10,000",Pending,10000.00
+2025-0014,"Sophia Isabelle N. Bautista",BSCRIM,2,2.35,"PHP 35,001-50,000",None,20000.00
+2025-0015,"Vincent Ryan F. Pangilinan",BSTM,3,2.72,"PHP 10,000-20,000",None,0.00
+2025-0016,"Michelle Ann B. Dela Cruz",BSAIS,4,1.08,"PHP 35,001-50,000",None,5000.00
+2025-0017,"Carlo Antonio S. Salazar",BSA,1,1.45,"PHP 10,000-20,000",Approved,0.00
+2025-0018,"Jasmine Rose M. Domingo",BSE-ENTREP,2,1.82,"Below PHP 10,000",Eligible,15000.00
+2025-0019,"Jericho Vince E. Ramos",BSIS,3,2.19,"PHP 35,001-50,000",None,20000.00
+2025-0020,"Patricia Mae A. Tolentino",BSCRIM,4,2.56,"PHP 10,000-20,000",None,0.00
+2025-0021,"Miguel Alfonso R. Garcia",BSTM,1,2.93,"Above PHP 50,000",None,5000.00
+2025-0022,"Angelica Mae L. Evangelista",BSAIS,2,1.29,"PHP 10,000-20,000",Approved,0.00
+2025-0023,"Joshua Gabriel D. Santos",BSA,3,1.66,"Above PHP 50,000",None,15000.00
+2025-0024,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.03,"PHP 35,001-50,000",None,20000.00
+2025-0025,"Kenneth Andrei P. Concepcion",BSIS,1,2.40,"PHP 10,000-20,000",None,0.00
+2025-0026,"Nicole Angela G. Castillo",BSCRIM,2,2.77,"Above PHP 50,000",None,5000.00
+2025-0027,"Bryan Matthew C. Ocampo",BSTM,3,1.13,"PHP 10,000-20,000",Approved,0.00
+2025-0028,"Janelle Denise T. Villanueva",BSAIS,4,1.50,"Above PHP 50,000",None,15000.00
+2025-0029,"Mark Angelo N. Dizon",BSA,1,1.87,"PHP 35,001-50,000",None,20000.00
+2025-0030,"Bea Pauline F. Reyes",BSE-ENTREP,2,2.24,"PHP 10,000-20,000",None,0.00
+2025-0031,"Gabriel Lorenzo B. Soriano",BSIS,3,2.61,"Above PHP 50,000",None,5000.00
+2025-0032,"Kristine Joy S. Valdez",BSCRIM,4,2.98,"PHP 20,001-35,000",None,10000.00
+2025-0033,"Francis Xavier M. Navarro",BSTM,1,1.34,"Above PHP 50,000",None,15000.00
+2025-0034,"Maria Clara E. Alvarez",BSAIS,2,1.71,"PHP 20,001-35,000",Eligible,15000.00
+2025-0035,"Rafael Luis A. Aquino",BSA,3,2.08,"PHP 10,000-20,000",Pending,20000.00
+2025-0036,"Danica Marie R. Mercado",BSE-ENTREP,4,2.45,"Above PHP 50,000",None,5000.00
+2025-0037,"Kevin Patrick L. Mendoza",BSIS,1,2.82,"PHP 20,001-35,000",None,10000.00
+2025-0038,"Stephanie Grace D. Magbanua",BSCRIM,2,1.18,"Above PHP 50,000",None,15000.00
+2025-0039,"John Cedric V. Aguilar",BSTM,3,1.55,"PHP 20,001-35,000",Approved,10000.00
+2025-0040,"Andrea Nicole P. Torres",BSAIS,4,1.92,"PHP 10,000-20,000",Eligible,5000.00
+2025-0041,"Christian Paul G. Cabrera",BSA,1,2.29,"Above PHP 50,000",None,5000.00
+2025-0042,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,2.66,"PHP 20,001-35,000",None,10000.00
+2025-0043,"Daniel Francis T. Manalo",BSIS,3,1.02,"Above PHP 50,000",None,15000.00
+2025-0044,"Hannah Louise N. Bautista",BSCRIM,4,1.39,"PHP 20,001-35,000",Pending,20000.00
+2025-0045,"Dominic Noel F. Pangilinan",BSTM,1,1.76,"PHP 10,000-20,000",Pending,10000.00
+2025-0046,"Camille Joy B. Dela Cruz",BSAIS,2,2.13,"Above PHP 50,000",None,5000.00
+2025-0047,"Paolo Enrico S. Salazar",BSA,3,2.50,"PHP 20,001-35,000",None,10000.00
+2025-0048,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,2.87,"Below PHP 10,000",None,15000.00
+2025-0049,"Adrian Marco E. Ramos",BSIS,1,1.23,"PHP 20,001-35,000",Eligible,15000.00
+2025-0050,"Rhea Camille A. Tolentino",BSCRIM,2,1.60,"Below PHP 10,000",Pending,20000.00
+2025-0051,"Juan Miguel R. Garcia",BSTM,3,1.97,"Above PHP 50,000",None,5000.00
+2025-0052,"Trisha Mae L. Evangelista",BSAIS,4,2.34,"PHP 20,001-35,000",None,10000.00
+2025-0053,"Nathaniel Jose D. Santos",BSA,1,2.71,"Below PHP 10,000",None,15000.00
+2025-0054,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.07,"PHP 20,001-35,000",Approved,0.00
+2025-0055,"Vincent Ryan P. Concepcion",BSIS,3,1.44,"Below PHP 10,000",Approved,0.00
+2025-0056,"Michelle Ann G. Castillo",BSCRIM,4,1.81,"Above PHP 50,000",None,5000.00
+2025-0057,"Carlo Antonio C. Ocampo",BSTM,1,2.18,"PHP 20,001-35,000",None,10000.00
+2025-0058,"Jasmine Rose T. Villanueva",BSAIS,2,2.55,"Below PHP 10,000",None,15000.00
+2025-0059,"Jericho Vince N. Dizon",BSA,3,2.92,"PHP 35,001-50,000",None,20000.00
+2025-0060,"Patricia Mae F. Reyes",BSE-ENTREP,4,1.28,"Below PHP 10,000",Approved,0.00
+2025-0061,"Miguel Alfonso B. Soriano",BSIS,1,1.65,"PHP 35,001-50,000",None,5000.00
+2025-0062,"Angelica Mae S. Valdez",BSCRIM,2,2.02,"PHP 20,001-35,000",Eligible,15000.00
+2025-0063,"Joshua Gabriel M. Navarro",BSTM,3,2.39,"Below PHP 10,000",None,15000.00
+2025-0064,"Katrina Anne E. Alvarez",BSAIS,4,2.76,"PHP 35,001-50,000",None,20000.00
+2025-0065,"Kenneth Andrei A. Aquino",BSA,1,1.12,"Below PHP 10,000",Approved,0.00
+2025-0066,"Nicole Angela R. Mercado",BSE-ENTREP,2,1.49,"PHP 35,001-50,000",None,5000.00
+2025-0067,"Bryan Matthew L. Mendoza",BSIS,3,1.86,"PHP 20,001-35,000",Pending,20000.00
+2025-0068,"Janelle Denise D. Magbanua",BSCRIM,4,2.23,"Below PHP 10,000",None,15000.00
+2025-0069,"Mark Angelo V. Aguilar",BSTM,1,2.60,"PHP 35,001-50,000",None,20000.00
+2025-0070,"Bea Pauline P. Torres",BSAIS,2,2.97,"PHP 10,000-20,000",None,0.00
+2025-0071,"Gabriel Lorenzo G. Cabrera",BSA,3,1.33,"PHP 35,001-50,000",None,5000.00
+2025-0072,"Kristine Joy C. Fernandez",BSE-ENTREP,4,1.70,"PHP 10,000-20,000",Approved,0.00
+2025-0073,"Francis Xavier T. Manalo",BSIS,1,2.07,"Below PHP 10,000",Pending,10000.00
+2025-0074,"Maria Clara N. Bautista",BSCRIM,2,2.44,"PHP 35,001-50,000",None,20000.00
+2025-0075,"Rafael Luis F. Pangilinan",BSTM,3,2.81,"PHP 10,000-20,000",None,0.00
+2025-0076,"Danica Marie B. Dela Cruz",BSAIS,4,1.17,"PHP 35,001-50,000",None,5000.00
+2025-0077,"Kevin Patrick S. Salazar",BSA,1,1.54,"PHP 10,000-20,000",Pending,20000.00
+2025-0078,"Stephanie Grace M. Domingo",BSE-ENTREP,2,1.91,"Below PHP 10,000",Eligible,15000.00
+2025-0079,"John Cedric E. Ramos",BSIS,3,2.28,"PHP 35,001-50,000",None,20000.00
+2025-0080,"Andrea Nicole A. Tolentino",BSCRIM,4,2.65,"PHP 10,000-20,000",None,0.00
+2025-0081,"Christian Paul R. Garcia",BSTM,1,1.01,"PHP 35,001-50,000",None,5000.00
+2025-0082,"Clarisse Faye L. Evangelista",BSAIS,2,1.38,"PHP 10,000-20,000",Approved,0.00
+2025-0083,"Daniel Francis D. Santos",BSA,3,1.75,"Above PHP 50,000",None,15000.00
+2025-0084,"Hannah Louise V. Pascual",BSE-ENTREP,4,2.12,"PHP 35,001-50,000",None,20000.00
+2025-0085,"Dominic Noel P. Concepcion",BSIS,1,2.49,"PHP 10,000-20,000",None,0.00
+2025-0086,"Camille Joy G. Castillo",BSCRIM,2,2.86,"Above PHP 50,000",None,5000.00
+2025-0087,"Paolo Enrico C. Ocampo",BSTM,3,1.22,"PHP 10,000-20,000",Approved,0.00
+2025-0088,"Alyssa Bianca T. Villanueva",BSAIS,4,1.59,"Above PHP 50,000",None,15000.00
+2025-0089,"Adrian Marco N. Dizon",BSA,1,1.96,"PHP 35,001-50,000",None,20000.00
+2025-0090,"Rhea Camille F. Reyes",BSE-ENTREP,2,2.33,"PHP 10,000-20,000",None,0.00
+2025-0091,"Juan Miguel B. Soriano",BSIS,3,2.70,"Above PHP 50,000",None,5000.00
+2025-0092,"Trisha Mae S. Valdez",BSCRIM,4,1.06,"PHP 10,000-20,000",Approved,0.00
+2025-0093,"Nathaniel Jose M. Navarro",BSTM,1,1.43,"Above PHP 50,000",None,15000.00
+2025-0094,"Sophia Isabelle E. Alvarez",BSAIS,2,1.80,"PHP 35,001-50,000",None,20000.00
+2025-0095,"Vincent Ryan A. Aquino",BSA,3,2.17,"PHP 10,000-20,000",None,0.00
+2025-0096,"Michelle Ann R. Mercado",BSE-ENTREP,4,2.54,"Above PHP 50,000",None,5000.00
+2025-0097,"Carlo Antonio L. Mendoza",BSIS,1,2.91,"PHP 20,001-35,000",None,10000.00
+2025-0098,"Jasmine Rose D. Magbanua",BSCRIM,2,1.27,"Above PHP 50,000",None,15000.00
+2025-0099,"Jericho Vince V. Aguilar",BSTM,3,1.64,"PHP 20,001-35,000",Approved,10000.00
+2025-0100,"Patricia Mae P. Torres",BSAIS,4,2.01,"PHP 10,000-20,000",Eligible,5000.00
+2025-0101,"Miguel Alfonso G. Cabrera",BSA,1,2.38,"Above PHP 50,000",None,5000.00
+2025-0102,"Angelica Mae C. Fernandez",BSE-ENTREP,2,2.75,"PHP 20,001-35,000",None,10000.00
+2025-0103,"Joshua Gabriel T. Manalo",BSIS,3,1.11,"Above PHP 50,000",None,15000.00
+2025-0104,"Katrina Anne N. Bautista",BSCRIM,4,1.48,"PHP 20,001-35,000",Pending,20000.00
+2025-0105,"Kenneth Andrei F. Pangilinan",BSTM,1,1.85,"PHP 10,000-20,000",Pending,10000.00
+2025-0106,"Nicole Angela B. Dela Cruz",BSAIS,2,2.22,"Above PHP 50,000",None,5000.00
+2025-0107,"Bryan Matthew S. Salazar",BSA,3,2.59,"PHP 20,001-35,000",None,10000.00
+2025-0108,"Janelle Denise M. Domingo",BSE-ENTREP,4,2.96,"Below PHP 10,000",None,15000.00
+2025-0109,"Mark Angelo E. Ramos",BSIS,1,1.32,"PHP 20,001-35,000",Eligible,15000.00
+2025-0110,"Bea Pauline A. Tolentino",BSCRIM,2,1.69,"Below PHP 10,000",Pending,20000.00
+2025-0111,"Gabriel Lorenzo R. Garcia",BSTM,3,2.06,"Above PHP 50,000",None,5000.00
+2025-0112,"Kristine Joy L. Evangelista",BSAIS,4,2.43,"PHP 20,001-35,000",None,10000.00
+2025-0113,"Francis Xavier D. Santos",BSA,1,2.80,"Below PHP 10,000",None,15000.00
+2025-0114,"Maria Clara V. Pascual",BSE-ENTREP,2,1.16,"PHP 20,001-35,000",Approved,0.00
+2025-0115,"Rafael Luis P. Concepcion",BSIS,3,1.53,"Below PHP 10,000",Eligible,15000.00
+2025-0116,"Danica Marie G. Castillo",BSCRIM,4,1.90,"Above PHP 50,000",None,5000.00
+2025-0117,"Kevin Patrick C. Ocampo",BSTM,1,2.27,"PHP 20,001-35,000",None,10000.00
+2025-0118,"Stephanie Grace T. Villanueva",BSAIS,2,2.64,"Below PHP 10,000",None,15000.00
+2025-0119,"John Cedric N. Dizon",BSA,3,1.00,"PHP 20,001-35,000",Pending,20000.00
+2025-0120,"Andrea Nicole F. Reyes",BSE-ENTREP,4,1.37,"Below PHP 10,000",Approved,0.00
+2025-0121,"Christian Paul B. Soriano",BSIS,1,1.74,"PHP 35,001-50,000",None,5000.00
+2025-0122,"Clarisse Faye S. Valdez",BSCRIM,2,2.11,"PHP 20,001-35,000",Eligible,15000.00
+2025-0123,"Daniel Francis M. Navarro",BSTM,3,2.48,"Below PHP 10,000",None,15000.00
+2025-0124,"Hannah Louise E. Alvarez",BSAIS,4,2.85,"PHP 35,001-50,000",None,20000.00
+2025-0125,"Dominic Noel A. Aquino",BSA,1,1.21,"Below PHP 10,000",Approved,0.00
+2025-0126,"Camille Joy R. Mercado",BSE-ENTREP,2,1.58,"PHP 35,001-50,000",None,5000.00
+2025-0127,"Paolo Enrico L. Mendoza",BSIS,3,1.95,"PHP 20,001-35,000",Pending,20000.00
+2025-0128,"Alyssa Bianca D. Magbanua",BSCRIM,4,2.32,"Below PHP 10,000",None,15000.00
+2025-0129,"Adrian Marco V. Aguilar",BSTM,1,2.69,"PHP 35,001-50,000",None,20000.00
+2025-0130,"Rhea Camille P. Torres",BSAIS,2,1.05,"Below PHP 10,000",Approved,0.00
+2025-0131,"Juan Miguel G. Cabrera",BSA,3,1.42,"PHP 35,001-50,000",None,5000.00
+2025-0132,"Trisha Mae C. Fernandez",BSE-ENTREP,4,1.79,"PHP 20,001-35,000",Eligible,5000.00
+2025-0133,"Nathaniel Jose T. Manalo",BSIS,1,2.16,"Below PHP 10,000",None,15000.00
+2025-0134,"Sophia Isabelle N. Bautista",BSCRIM,2,2.53,"PHP 35,001-50,000",None,20000.00
+2025-0135,"Vincent Ryan F. Pangilinan",BSTM,3,2.90,"PHP 10,000-20,000",None,0.00
+2025-0136,"Michelle Ann B. Dela Cruz",BSAIS,4,1.26,"PHP 35,001-50,000",None,5000.00
+2025-0137,"Carlo Antonio S. Salazar",BSA,1,1.63,"PHP 10,000-20,000",Pending,20000.00
+2025-0138,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.00,"Below PHP 10,000",Eligible,15000.00
+2025-0139,"Jericho Vince E. Ramos",BSIS,3,2.37,"PHP 35,001-50,000",None,20000.00
+2025-0140,"Patricia Mae A. Tolentino",BSCRIM,4,2.74,"PHP 10,000-20,000",None,0.00
+2025-0141,"Miguel Alfonso R. Garcia",BSTM,1,1.10,"PHP 35,001-50,000",None,5000.00
+2025-0142,"Angelica Mae L. Evangelista",BSAIS,2,1.47,"PHP 10,000-20,000",Eligible,15000.00
+2025-0143,"Joshua Gabriel D. Santos",BSA,3,1.84,"Below PHP 10,000",Pending,20000.00
+2025-0144,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.21,"PHP 35,001-50,000",None,20000.00
+2025-0145,"Kenneth Andrei P. Concepcion",BSIS,1,2.58,"PHP 10,000-20,000",None,0.00
+2025-0146,"Nicole Angela G. Castillo",BSCRIM,2,2.95,"Above PHP 50,000",None,5000.00
+2025-0147,"Bryan Matthew C. Ocampo",BSTM,3,1.31,"PHP 10,000-20,000",Approved,0.00
+2025-0148,"Janelle Denise T. Villanueva",BSAIS,4,1.68,"Above PHP 50,000",None,15000.00
+2025-0149,"Mark Angelo N. Dizon",BSA,1,2.05,"PHP 35,001-50,000",None,20000.00
+2025-0150,"Bea Pauline F. Reyes",BSE-ENTREP,2,2.42,"PHP 10,000-20,000",None,0.00
+2025-0151,"Gabriel Lorenzo B. Soriano",BSIS,3,2.79,"Above PHP 50,000",None,5000.00
+2025-0152,"Kristine Joy S. Valdez",BSCRIM,4,1.15,"PHP 10,000-20,000",Approved,0.00
+2025-0153,"Francis Xavier M. Navarro",BSTM,1,1.52,"Above PHP 50,000",None,15000.00
+2025-0154,"Maria Clara E. Alvarez",BSAIS,2,1.89,"PHP 35,001-50,000",None,20000.00
+2025-0155,"Rafael Luis A. Aquino",BSA,3,2.26,"PHP 10,000-20,000",None,0.00
+2025-0156,"Danica Marie R. Mercado",BSE-ENTREP,4,2.63,"Above PHP 50,000",None,5000.00
+2025-0157,"Kevin Patrick L. Mendoza",BSIS,1,3.00,"PHP 20,001-35,000",None,10000.00
+2025-0158,"Stephanie Grace D. Magbanua",BSCRIM,2,1.36,"Above PHP 50,000",None,15000.00
+2025-0159,"John Cedric V. Aguilar",BSTM,3,1.73,"PHP 20,001-35,000",Approved,10000.00
+2025-0160,"Andrea Nicole P. Torres",BSAIS,4,2.10,"PHP 10,000-20,000",Eligible,5000.00
+2025-0161,"Christian Paul G. Cabrera",BSA,1,2.47,"Above PHP 50,000",None,5000.00
+2025-0162,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,2.84,"PHP 20,001-35,000",None,10000.00
+2025-0163,"Daniel Francis T. Manalo",BSIS,3,1.20,"Above PHP 50,000",None,15000.00
+2025-0164,"Hannah Louise N. Bautista",BSCRIM,4,1.57,"PHP 20,001-35,000",Pending,20000.00
+2025-0165,"Dominic Noel F. Pangilinan",BSTM,1,1.94,"PHP 10,000-20,000",Pending,10000.00
+2025-0166,"Camille Joy B. Dela Cruz",BSAIS,2,2.31,"Above PHP 50,000",None,5000.00
+2025-0167,"Paolo Enrico S. Salazar",BSA,3,2.68,"PHP 20,001-35,000",None,10000.00
+2025-0168,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.04,"Above PHP 50,000",None,15000.00
+2025-0169,"Adrian Marco E. Ramos",BSIS,1,1.41,"PHP 20,001-35,000",Eligible,15000.00
+2025-0170,"Rhea Camille A. Tolentino",BSCRIM,2,1.78,"PHP 10,000-20,000",Eligible,15000.00
+2025-0171,"Juan Miguel R. Garcia",BSTM,3,2.15,"Above PHP 50,000",None,5000.00
+2025-0172,"Trisha Mae L. Evangelista",BSAIS,4,2.52,"PHP 20,001-35,000",None,10000.00
+2025-0173,"Nathaniel Jose D. Santos",BSA,1,2.89,"Below PHP 10,000",None,15000.00
+2025-0174,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.25,"PHP 20,001-35,000",Approved,0.00
+2025-0175,"Vincent Ryan P. Concepcion",BSIS,3,1.62,"Below PHP 10,000",Eligible,15000.00
+2025-0176,"Michelle Ann G. Castillo",BSCRIM,4,1.99,"Above PHP 50,000",None,5000.00
+2025-0177,"Carlo Antonio C. Ocampo",BSTM,1,2.36,"PHP 20,001-35,000",None,10000.00
+2025-0178,"Jasmine Rose T. Villanueva",BSAIS,2,2.73,"Below PHP 10,000",None,15000.00
+2025-0179,"Jericho Vince N. Dizon",BSA,3,1.09,"PHP 20,001-35,000",Pending,20000.00
+2025-0180,"Patricia Mae F. Reyes",BSE-ENTREP,4,1.46,"Below PHP 10,000",Approved,0.00
+2025-0181,"Miguel Alfonso B. Soriano",BSIS,1,1.83,"Above PHP 50,000",None,5000.00
+2025-0182,"Angelica Mae S. Valdez",BSCRIM,2,2.20,"PHP 20,001-35,000",None,10000.00
+2025-0183,"Joshua Gabriel M. Navarro",BSTM,3,2.57,"Below PHP 10,000",None,15000.00
+2025-0184,"Katrina Anne E. Alvarez",BSAIS,4,2.94,"PHP 35,001-50,000",None,20000.00
+2025-0185,"Kenneth Andrei A. Aquino",BSA,1,1.30,"Below PHP 10,000",Approved,0.00
+2025-0186,"Nicole Angela R. Mercado",BSE-ENTREP,2,1.67,"PHP 35,001-50,000",None,5000.00
+2025-0187,"Bryan Matthew L. Mendoza",BSIS,3,2.04,"PHP 20,001-35,000",Pending,20000.00
+2025-0188,"Janelle Denise D. Magbanua",BSCRIM,4,2.41,"Below PHP 10,000",None,15000.00
+2025-0189,"Mark Angelo V. Aguilar",BSTM,1,2.78,"PHP 35,001-50,000",None,20000.00
+2025-0190,"Bea Pauline P. Torres",BSAIS,2,1.14,"Below PHP 10,000",Approved,0.00
+2025-0191,"Gabriel Lorenzo G. Cabrera",BSA,3,1.51,"PHP 35,001-50,000",None,5000.00
+2025-0192,"Kristine Joy C. Fernandez",BSE-ENTREP,4,1.88,"PHP 20,001-35,000",Eligible,5000.00
+2025-0193,"Francis Xavier T. Manalo",BSIS,1,2.25,"Below PHP 10,000",None,15000.00
+2025-0194,"Maria Clara N. Bautista",BSCRIM,2,2.62,"PHP 35,001-50,000",None,20000.00
+2025-0195,"Rafael Luis F. Pangilinan",BSTM,3,2.99,"PHP 10,000-20,000",None,0.00
+2025-0196,"Danica Marie B. Dela Cruz",BSAIS,4,1.35,"PHP 35,001-50,000",None,5000.00
+2025-0197,"Kevin Patrick S. Salazar",BSA,1,1.72,"PHP 10,000-20,000",Pending,20000.00
+2025-0198,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.09,"Below PHP 10,000",Eligible,15000.00
+2025-0199,"John Cedric E. Ramos",BSIS,3,2.46,"PHP 35,001-50,000",None,20000.00
+2025-0200,"Andrea Nicole A. Tolentino",BSCRIM,4,2.83,"PHP 10,000-20,000",None,0.00
+2025-0201,"Christian Paul R. Garcia",BSTM,1,1.19,"PHP 35,001-50,000",None,5000.00
+2025-0202,"Clarisse Faye L. Evangelista",BSAIS,2,1.56,"PHP 10,000-20,000",Eligible,15000.00
+2025-0203,"Daniel Francis D. Santos",BSA,3,1.93,"Below PHP 10,000",Pending,20000.00
+2025-0204,"Hannah Louise V. Pascual",BSE-ENTREP,4,2.30,"PHP 35,001-50,000",None,20000.00
+2025-0205,"Dominic Noel P. Concepcion",BSIS,1,2.67,"PHP 10,000-20,000",None,0.00
+2025-0206,"Camille Joy G. Castillo",BSCRIM,2,1.03,"PHP 35,001-50,000",None,5000.00
+2025-0207,"Paolo Enrico C. Ocampo",BSTM,3,1.40,"PHP 10,000-20,000",Approved,0.00
+2025-0208,"Alyssa Bianca T. Villanueva",BSAIS,4,1.77,"Below PHP 10,000",Eligible,5000.00
+2025-0209,"Adrian Marco N. Dizon",BSA,1,2.14,"PHP 35,001-50,000",None,20000.00
+2025-0210,"Rhea Camille F. Reyes",BSE-ENTREP,2,2.51,"PHP 10,000-20,000",None,0.00
+2025-0211,"Juan Miguel B. Soriano",BSIS,3,2.88,"Above PHP 50,000",None,5000.00
+2025-0212,"Trisha Mae S. Valdez",BSCRIM,4,1.24,"PHP 10,000-20,000",Approved,0.00
+2025-0213,"Nathaniel Jose M. Navarro",BSTM,1,1.61,"Above PHP 50,000",None,15000.00
+2025-0214,"Sophia Isabelle E. Alvarez",BSAIS,2,1.98,"PHP 35,001-50,000",None,20000.00
+2025-0215,"Vincent Ryan A. Aquino",BSA,3,2.35,"PHP 10,000-20,000",None,0.00
+2025-0216,"Michelle Ann R. Mercado",BSE-ENTREP,4,2.72,"Above PHP 50,000",None,5000.00
+2025-0217,"Carlo Antonio L. Mendoza",BSIS,1,1.08,"PHP 10,000-20,000",Approved,0.00
+2025-0218,"Jasmine Rose D. Magbanua",BSCRIM,2,1.45,"Above PHP 50,000",None,15000.00
+2025-0219,"Jericho Vince V. Aguilar",BSTM,3,1.82,"PHP 35,001-50,000",None,20000.00
+2025-0220,"Patricia Mae P. Torres",BSAIS,4,2.19,"PHP 10,000-20,000",None,0.00
+2025-0221,"Miguel Alfonso G. Cabrera",BSA,1,2.56,"Above PHP 50,000",None,5000.00
+2025-0222,"Angelica Mae C. Fernandez",BSE-ENTREP,2,2.93,"PHP 20,001-35,000",None,10000.00
+2025-0223,"Joshua Gabriel T. Manalo",BSIS,3,1.29,"Above PHP 50,000",None,15000.00
+2025-0224,"Katrina Anne N. Bautista",BSCRIM,4,1.66,"PHP 20,001-35,000",Pending,20000.00
+2025-0225,"Kenneth Andrei F. Pangilinan",BSTM,1,2.03,"PHP 10,000-20,000",Pending,10000.00
+2025-0226,"Nicole Angela B. Dela Cruz",BSAIS,2,2.40,"Above PHP 50,000",None,5000.00
+2025-0227,"Bryan Matthew S. Salazar",BSA,3,2.77,"PHP 20,001-35,000",None,10000.00
+2025-0228,"Janelle Denise M. Domingo",BSE-ENTREP,4,1.13,"Above PHP 50,000",None,15000.00
+2025-0229,"Mark Angelo E. Ramos",BSIS,1,1.50,"PHP 20,001-35,000",Eligible,15000.00
+2025-0230,"Bea Pauline A. Tolentino",BSCRIM,2,1.87,"PHP 10,000-20,000",Eligible,15000.00
+2025-0231,"Gabriel Lorenzo R. Garcia",BSTM,3,2.24,"Above PHP 50,000",None,5000.00
+2025-0232,"Kristine Joy L. Evangelista",BSAIS,4,2.61,"PHP 20,001-35,000",None,10000.00
+2025-0233,"Francis Xavier D. Santos",BSA,1,2.98,"Below PHP 10,000",None,15000.00
+2025-0234,"Maria Clara V. Pascual",BSE-ENTREP,2,1.34,"PHP 20,001-35,000",Approved,0.00
+2025-0235,"Rafael Luis P. Concepcion",BSIS,3,1.71,"Below PHP 10,000",Eligible,15000.00
+2025-0236,"Danica Marie G. Castillo",BSCRIM,4,2.08,"Above PHP 50,000",None,5000.00
+2025-0237,"Kevin Patrick C. Ocampo",BSTM,1,2.45,"PHP 20,001-35,000",None,10000.00
+2025-0238,"Stephanie Grace T. Villanueva",BSAIS,2,2.82,"Below PHP 10,000",None,15000.00
+2025-0239,"John Cedric N. Dizon",BSA,3,1.18,"PHP 20,001-35,000",Pending,20000.00
+2025-0240,"Andrea Nicole F. Reyes",BSE-ENTREP,4,1.55,"Below PHP 10,000",Approved,0.00
+2025-0241,"Christian Paul B. Soriano",BSIS,1,1.92,"Above PHP 50,000",None,5000.00
+2025-0242,"Clarisse Faye S. Valdez",BSCRIM,2,2.29,"PHP 20,001-35,000",None,10000.00
+2025-0243,"Daniel Francis M. Navarro",BSTM,3,2.66,"Below PHP 10,000",None,15000.00
+2025-0244,"Hannah Louise E. Alvarez",BSAIS,4,1.02,"PHP 20,001-35,000",Eligible,15000.00
+2025-0245,"Dominic Noel A. Aquino",BSA,1,1.39,"Below PHP 10,000",Approved,0.00
+2025-0246,"Camille Joy R. Mercado",BSE-ENTREP,2,1.76,"Above PHP 50,000",None,5000.00
+2025-0247,"Paolo Enrico L. Mendoza",BSIS,3,2.13,"PHP 20,001-35,000",Pending,20000.00
+2025-0248,"Alyssa Bianca D. Magbanua",BSCRIM,4,2.50,"Below PHP 10,000",None,15000.00
+2025-0249,"Adrian Marco V. Aguilar",BSTM,1,2.87,"PHP 35,001-50,000",None,20000.00
+2025-0250,"Rhea Camille P. Torres",BSAIS,2,1.23,"Below PHP 10,000",Approved,0.00
+2025-0251,"Juan Miguel G. Cabrera",BSA,3,1.60,"PHP 35,001-50,000",None,5000.00
+2025-0252,"Trisha Mae C. Fernandez",BSE-ENTREP,4,1.97,"PHP 20,001-35,000",Eligible,5000.00
+2025-0253,"Nathaniel Jose T. Manalo",BSIS,1,2.34,"Below PHP 10,000",None,15000.00
+2025-0254,"Sophia Isabelle N. Bautista",BSCRIM,2,2.71,"PHP 35,001-50,000",None,20000.00
+2025-0255,"Vincent Ryan F. Pangilinan",BSTM,3,1.07,"Below PHP 10,000",Approved,0.00
+2025-0256,"Michelle Ann B. Dela Cruz",BSAIS,4,1.44,"PHP 35,001-50,000",None,5000.00
+2025-0257,"Carlo Antonio S. Salazar",BSA,1,1.81,"PHP 20,001-35,000",Pending,10000.00
+2025-0258,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.18,"Below PHP 10,000",None,15000.00
+2025-0259,"Jericho Vince E. Ramos",BSIS,3,2.55,"PHP 35,001-50,000",None,20000.00
+2025-0260,"Patricia Mae A. Tolentino",BSCRIM,4,2.92,"PHP 10,000-20,000",None,0.00
+2025-0261,"Miguel Alfonso R. Garcia",BSTM,1,1.28,"PHP 35,001-50,000",None,5000.00
+2025-0262,"Angelica Mae L. Evangelista",BSAIS,2,1.65,"PHP 10,000-20,000",Eligible,15000.00
+2025-0263,"Joshua Gabriel D. Santos",BSA,3,2.02,"Below PHP 10,000",Pending,20000.00
+2025-0264,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.39,"PHP 35,001-50,000",None,20000.00
+2025-0265,"Kenneth Andrei P. Concepcion",BSIS,1,2.76,"PHP 10,000-20,000",None,0.00
+2025-0266,"Nicole Angela G. Castillo",BSCRIM,2,1.12,"PHP 35,001-50,000",None,5000.00
+2025-0267,"Bryan Matthew C. Ocampo",BSTM,3,1.49,"PHP 10,000-20,000",Approved,10000.00
+2025-0268,"Janelle Denise T. Villanueva",BSAIS,4,1.86,"Below PHP 10,000",Eligible,5000.00
+2025-0269,"Mark Angelo N. Dizon",BSA,1,2.23,"PHP 35,001-50,000",None,20000.00
+2025-0270,"Bea Pauline F. Reyes",BSE-ENTREP,2,2.60,"PHP 10,000-20,000",None,0.00
+2025-0271,"Gabriel Lorenzo B. Soriano",BSIS,3,2.97,"Above PHP 50,000",None,5000.00
+2025-0272,"Kristine Joy S. Valdez",BSCRIM,4,1.33,"PHP 10,000-20,000",Approved,0.00
+2025-0273,"Francis Xavier M. Navarro",BSTM,1,1.70,"Above PHP 50,000",None,15000.00
+2025-0274,"Maria Clara E. Alvarez",BSAIS,2,2.07,"PHP 35,001-50,000",None,20000.00
+2025-0275,"Rafael Luis A. Aquino",BSA,3,2.44,"PHP 10,000-20,000",None,0.00
+2025-0276,"Danica Marie R. Mercado",BSE-ENTREP,4,2.81,"Above PHP 50,000",None,5000.00
+2025-0277,"Kevin Patrick L. Mendoza",BSIS,1,1.17,"PHP 10,000-20,000",Approved,0.00
+2025-0278,"Stephanie Grace D. Magbanua",BSCRIM,2,1.54,"Above PHP 50,000",None,15000.00
+2025-0279,"John Cedric V. Aguilar",BSTM,3,1.91,"PHP 35,001-50,000",None,20000.00
+2025-0280,"Andrea Nicole P. Torres",BSAIS,4,2.28,"PHP 10,000-20,000",None,0.00
+2025-0281,"Christian Paul G. Cabrera",BSA,1,2.65,"Above PHP 50,000",None,5000.00
+2025-0282,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.01,"PHP 10,000-20,000",Approved,0.00
+2025-0283,"Daniel Francis T. Manalo",BSIS,3,1.38,"Above PHP 50,000",None,15000.00
+2025-0284,"Hannah Louise N. Bautista",BSCRIM,4,1.75,"PHP 20,001-35,000",Pending,20000.00
+2025-0285,"Dominic Noel F. Pangilinan",BSTM,1,2.12,"PHP 10,000-20,000",Pending,10000.00
+2025-0286,"Camille Joy B. Dela Cruz",BSAIS,2,2.49,"Above PHP 50,000",None,5000.00
+2025-0287,"Paolo Enrico S. Salazar",BSA,3,2.86,"PHP 20,001-35,000",None,10000.00
+2025-0288,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.22,"Above PHP 50,000",None,15000.00
+2025-0289,"Adrian Marco E. Ramos",BSIS,1,1.59,"PHP 20,001-35,000",Eligible,15000.00
+2025-0290,"Rhea Camille A. Tolentino",BSCRIM,2,1.96,"PHP 10,000-20,000",Eligible,15000.00
+2025-0291,"Juan Miguel R. Garcia",BSTM,3,2.33,"Above PHP 50,000",None,5000.00
+2025-0292,"Trisha Mae L. Evangelista",BSAIS,4,2.70,"PHP 20,001-35,000",None,10000.00
+2025-0293,"Nathaniel Jose D. Santos",BSA,1,1.06,"Above PHP 50,000",None,15000.00
+2025-0294,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.43,"PHP 20,001-35,000",Approved,0.00
+2025-0295,"Vincent Ryan P. Concepcion",BSIS,3,1.80,"PHP 10,000-20,000",Pending,20000.00
+2025-0296,"Michelle Ann G. Castillo",BSCRIM,4,2.17,"Above PHP 50,000",None,5000.00
+2025-0297,"Carlo Antonio C. Ocampo",BSTM,1,2.54,"PHP 20,001-35,000",None,10000.00
+2025-0298,"Jasmine Rose T. Villanueva",BSAIS,2,2.91,"Below PHP 10,000",None,15000.00
+2025-0299,"Jericho Vince N. Dizon",BSA,3,1.27,"PHP 20,001-35,000",Pending,20000.00
+2025-0300,"Patricia Mae F. Reyes",BSE-ENTREP,4,1.64,"Below PHP 10,000",Approved,0.00
+2025-0301,"Miguel Alfonso B. Soriano",BSIS,1,2.01,"Above PHP 50,000",None,5000.00
+2025-0302,"Angelica Mae S. Valdez",BSCRIM,2,2.38,"PHP 20,001-35,000",None,10000.00
+2025-0303,"Joshua Gabriel M. Navarro",BSTM,3,2.75,"Below PHP 10,000",None,15000.00
+2025-0304,"Katrina Anne E. Alvarez",BSAIS,4,1.11,"PHP 20,001-35,000",Eligible,15000.00
+2025-0305,"Kenneth Andrei A. Aquino",BSA,1,1.48,"Below PHP 10,000",Pending,20000.00
+2025-0306,"Nicole Angela R. Mercado",BSE-ENTREP,2,1.85,"Above PHP 50,000",None,5000.00
+2025-0307,"Bryan Matthew L. Mendoza",BSIS,3,2.22,"PHP 20,001-35,000",None,10000.00
+2025-0308,"Janelle Denise D. Magbanua",BSCRIM,4,2.59,"Below PHP 10,000",None,15000.00
+2025-0309,"Mark Angelo V. Aguilar",BSTM,1,2.96,"PHP 35,001-50,000",None,20000.00
+2025-0310,"Bea Pauline P. Torres",BSAIS,2,1.32,"Below PHP 10,000",Approved,0.00
+2025-0311,"Gabriel Lorenzo G. Cabrera",BSA,3,1.69,"PHP 35,001-50,000",None,5000.00
+2025-0312,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.06,"PHP 20,001-35,000",Eligible,5000.00
+2025-0313,"Francis Xavier T. Manalo",BSIS,1,2.43,"Below PHP 10,000",None,15000.00
+2025-0314,"Maria Clara N. Bautista",BSCRIM,2,2.80,"PHP 35,001-50,000",None,20000.00
+2025-0315,"Rafael Luis F. Pangilinan",BSTM,3,1.16,"Below PHP 10,000",Approved,0.00
+2025-0316,"Danica Marie B. Dela Cruz",BSAIS,4,1.53,"PHP 35,001-50,000",None,5000.00
+2025-0317,"Kevin Patrick S. Salazar",BSA,1,1.90,"PHP 20,001-35,000",Pending,10000.00
+2025-0318,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.27,"Below PHP 10,000",None,15000.00
+2025-0319,"John Cedric E. Ramos",BSIS,3,2.64,"PHP 35,001-50,000",None,20000.00
+2025-0320,"Andrea Nicole A. Tolentino",BSCRIM,4,1.00,"Below PHP 10,000",Approved,0.00
+2025-0321,"Christian Paul R. Garcia",BSTM,1,1.37,"PHP 35,001-50,000",None,5000.00
+2025-0322,"Clarisse Faye L. Evangelista",BSAIS,2,1.74,"PHP 10,000-20,000",Eligible,15000.00
+2025-0323,"Daniel Francis D. Santos",BSA,3,2.11,"Below PHP 10,000",Pending,20000.00
+2025-0324,"Hannah Louise V. Pascual",BSE-ENTREP,4,2.48,"PHP 35,001-50,000",None,20000.00
+2025-0325,"Dominic Noel P. Concepcion",BSIS,1,2.85,"PHP 10,000-20,000",None,0.00
+2025-0326,"Camille Joy G. Castillo",BSCRIM,2,1.21,"PHP 35,001-50,000",None,5000.00
+2025-0327,"Paolo Enrico C. Ocampo",BSTM,3,1.58,"PHP 10,000-20,000",Approved,10000.00
+2025-0328,"Alyssa Bianca T. Villanueva",BSAIS,4,1.95,"Below PHP 10,000",Eligible,5000.00
+2025-0329,"Adrian Marco N. Dizon",BSA,1,2.32,"PHP 35,001-50,000",None,20000.00
+2025-0330,"Rhea Camille F. Reyes",BSE-ENTREP,2,2.69,"PHP 10,000-20,000",None,0.00
+2025-0331,"Juan Miguel B. Soriano",BSIS,3,1.05,"PHP 35,001-50,000",None,5000.00
+2025-0332,"Trisha Mae S. Valdez",BSCRIM,4,1.42,"PHP 10,000-20,000",Approved,0.00
+2025-0333,"Nathaniel Jose M. Navarro",BSTM,1,1.79,"Below PHP 10,000",Pending,10000.00
+2025-0334,"Sophia Isabelle E. Alvarez",BSAIS,2,2.16,"PHP 35,001-50,000",None,20000.00
+2025-0335,"Vincent Ryan A. Aquino",BSA,3,2.53,"PHP 10,000-20,000",None,0.00
+2025-0336,"Michelle Ann R. Mercado",BSE-ENTREP,4,2.90,"Above PHP 50,000",None,5000.00
+2025-0337,"Carlo Antonio L. Mendoza",BSIS,1,1.26,"PHP 10,000-20,000",Approved,0.00
+2025-0338,"Jasmine Rose D. Magbanua",BSCRIM,2,1.63,"Above PHP 50,000",None,15000.00
+2025-0339,"Jericho Vince V. Aguilar",BSTM,3,2.00,"PHP 35,001-50,000",None,20000.00
+2025-0340,"Patricia Mae P. Torres",BSAIS,4,2.37,"PHP 10,000-20,000",None,0.00
+2025-0341,"Miguel Alfonso G. Cabrera",BSA,1,2.74,"Above PHP 50,000",None,5000.00
+2025-0342,"Angelica Mae C. Fernandez",BSE-ENTREP,2,1.10,"PHP 10,000-20,000",Approved,0.00
+2025-0343,"Joshua Gabriel T. Manalo",BSIS,3,1.47,"Above PHP 50,000",None,15000.00
+2025-0344,"Katrina Anne N. Bautista",BSCRIM,4,1.84,"PHP 35,001-50,000",None,20000.00
+2025-0345,"Kenneth Andrei F. Pangilinan",BSTM,1,2.21,"PHP 10,000-20,000",None,0.00
+2025-0346,"Nicole Angela B. Dela Cruz",BSAIS,2,2.58,"Above PHP 50,000",None,5000.00
+2025-0347,"Bryan Matthew S. Salazar",BSA,3,2.95,"PHP 20,001-35,000",None,10000.00
+2025-0348,"Janelle Denise M. Domingo",BSE-ENTREP,4,1.31,"Above PHP 50,000",None,15000.00
+2025-0349,"Mark Angelo E. Ramos",BSIS,1,1.68,"PHP 20,001-35,000",Eligible,15000.00
+2025-0350,"Bea Pauline A. Tolentino",BSCRIM,2,2.05,"PHP 10,000-20,000",Eligible,15000.00
+2025-0351,"Gabriel Lorenzo R. Garcia",BSTM,3,2.42,"Above PHP 50,000",None,5000.00
+2025-0352,"Kristine Joy L. Evangelista",BSAIS,4,2.79,"PHP 20,001-35,000",None,10000.00
+2025-0353,"Francis Xavier D. Santos",BSA,1,1.15,"Above PHP 50,000",None,15000.00
+2025-0354,"Maria Clara V. Pascual",BSE-ENTREP,2,1.52,"PHP 20,001-35,000",Approved,0.00
+2025-0355,"Rafael Luis P. Concepcion",BSIS,3,1.89,"PHP 10,000-20,000",Pending,20000.00
+2025-0356,"Danica Marie G. Castillo",BSCRIM,4,2.26,"Above PHP 50,000",None,5000.00
+2025-0357,"Kevin Patrick C. Ocampo",BSTM,1,2.63,"PHP 20,001-35,000",None,10000.00
+2025-0358,"Stephanie Grace T. Villanueva",BSAIS,2,3.00,"Below PHP 10,000",None,15000.00
+2025-0359,"John Cedric N. Dizon",BSA,3,1.36,"PHP 20,001-35,000",Pending,20000.00
+2025-0360,"Andrea Nicole F. Reyes",BSE-ENTREP,4,1.73,"Below PHP 10,000",Approved,0.00
+2025-0361,"Christian Paul B. Soriano",BSIS,1,2.10,"Above PHP 50,000",None,5000.00
+2025-0362,"Clarisse Faye S. Valdez",BSCRIM,2,2.47,"PHP 20,001-35,000",None,10000.00
+2025-0363,"Daniel Francis M. Navarro",BSTM,3,2.84,"Below PHP 10,000",None,15000.00
+2025-0364,"Hannah Louise E. Alvarez",BSAIS,4,1.20,"PHP 20,001-35,000",Eligible,15000.00
+2025-0365,"Dominic Noel A. Aquino",BSA,1,1.57,"Below PHP 10,000",Pending,20000.00
+2025-0366,"Camille Joy R. Mercado",BSE-ENTREP,2,1.94,"Above PHP 50,000",None,5000.00
+2025-0367,"Paolo Enrico L. Mendoza",BSIS,3,2.31,"PHP 20,001-35,000",None,10000.00
+2025-0368,"Alyssa Bianca D. Magbanua",BSCRIM,4,2.68,"Below PHP 10,000",None,15000.00
+2025-0369,"Adrian Marco V. Aguilar",BSTM,1,1.04,"PHP 20,001-35,000",Approved,10000.00
+2025-0370,"Rhea Camille P. Torres",BSAIS,2,1.41,"Below PHP 10,000",Approved,0.00
+2025-0371,"Juan Miguel G. Cabrera",BSA,3,1.78,"Above PHP 50,000",None,5000.00
+2025-0372,"Trisha Mae C. Fernandez",BSE-ENTREP,4,2.15,"PHP 20,001-35,000",Eligible,5000.00
+2025-0373,"Nathaniel Jose T. Manalo",BSIS,1,2.52,"Below PHP 10,000",None,15000.00
+2025-0374,"Sophia Isabelle N. Bautista",BSCRIM,2,2.89,"PHP 35,001-50,000",None,20000.00
+2025-0375,"Vincent Ryan F. Pangilinan",BSTM,3,1.25,"Below PHP 10,000",Approved,0.00
+2025-0376,"Michelle Ann B. Dela Cruz",BSAIS,4,1.62,"PHP 35,001-50,000",None,5000.00
+2025-0377,"Carlo Antonio S. Salazar",BSA,1,1.99,"PHP 20,001-35,000",Pending,10000.00
+2025-0378,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.36,"Below PHP 10,000",None,15000.00
+2025-0379,"Jericho Vince E. Ramos",BSIS,3,2.73,"PHP 35,001-50,000",None,20000.00
+2025-0380,"Patricia Mae A. Tolentino",BSCRIM,4,1.09,"Below PHP 10,000",Approved,0.00
+2025-0381,"Miguel Alfonso R. Garcia",BSTM,1,1.46,"PHP 35,001-50,000",None,5000.00
+2025-0382,"Angelica Mae L. Evangelista",BSAIS,2,1.83,"PHP 20,001-35,000",Eligible,15000.00
+2025-0383,"Joshua Gabriel D. Santos",BSA,3,2.20,"Below PHP 10,000",None,15000.00
+2025-0384,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.57,"PHP 35,001-50,000",None,20000.00
+2025-0385,"Kenneth Andrei P. Concepcion",BSIS,1,2.94,"PHP 10,000-20,000",None,0.00
+2025-0386,"Nicole Angela G. Castillo",BSCRIM,2,1.30,"PHP 35,001-50,000",None,5000.00
+2025-0387,"Bryan Matthew C. Ocampo",BSTM,3,1.67,"PHP 10,000-20,000",Approved,10000.00
+2025-0388,"Janelle Denise T. Villanueva",BSAIS,4,2.04,"Below PHP 10,000",Eligible,5000.00
+2025-0389,"Mark Angelo N. Dizon",BSA,1,2.41,"PHP 35,001-50,000",None,20000.00
+2025-0390,"Bea Pauline F. Reyes",BSE-ENTREP,2,2.78,"PHP 10,000-20,000",None,0.00
+2025-0391,"Gabriel Lorenzo B. Soriano",BSIS,3,1.14,"PHP 35,001-50,000",None,5000.00
+2025-0392,"Kristine Joy S. Valdez",BSCRIM,4,1.51,"PHP 10,000-20,000",Pending,20000.00
+2025-0393,"Francis Xavier M. Navarro",BSTM,1,1.88,"Below PHP 10,000",Pending,10000.00
+2025-0394,"Maria Clara E. Alvarez",BSAIS,2,2.25,"PHP 35,001-50,000",None,20000.00
+2025-0395,"Rafael Luis A. Aquino",BSA,3,2.62,"PHP 10,000-20,000",None,0.00
+2025-0396,"Danica Marie R. Mercado",BSE-ENTREP,4,2.99,"Above PHP 50,000",None,5000.00
+2025-0397,"Kevin Patrick L. Mendoza",BSIS,1,1.35,"PHP 10,000-20,000",Approved,0.00
+2025-0398,"Stephanie Grace D. Magbanua",BSCRIM,2,1.72,"Above PHP 50,000",None,15000.00
+2025-0399,"John Cedric V. Aguilar",BSTM,3,2.09,"PHP 35,001-50,000",None,20000.00
+2025-0400,"Andrea Nicole P. Torres",BSAIS,4,2.46,"PHP 10,000-20,000",None,0.00
+2025-0401,"Christian Paul G. Cabrera",BSA,1,2.83,"Above PHP 50,000",None,5000.00
+2025-0402,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.19,"PHP 10,000-20,000",Approved,0.00
+2025-0403,"Daniel Francis T. Manalo",BSIS,3,1.56,"Above PHP 50,000",None,15000.00
+2025-0404,"Hannah Louise N. Bautista",BSCRIM,4,1.93,"PHP 35,001-50,000",None,20000.00
+2025-0405,"Dominic Noel F. Pangilinan",BSTM,1,2.30,"PHP 10,000-20,000",None,0.00
+2025-0406,"Camille Joy B. Dela Cruz",BSAIS,2,2.67,"Above PHP 50,000",None,5000.00
+2025-0407,"Paolo Enrico S. Salazar",BSA,3,1.03,"PHP 10,000-20,000",Approved,0.00
+2025-0408,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.40,"Above PHP 50,000",None,15000.00
+2025-0409,"Adrian Marco E. Ramos",BSIS,1,1.77,"PHP 35,001-50,000",None,20000.00
+2025-0410,"Rhea Camille A. Tolentino",BSCRIM,2,2.14,"PHP 10,000-20,000",Eligible,15000.00
+2025-0411,"Juan Miguel R. Garcia",BSTM,3,2.51,"Above PHP 50,000",None,5000.00
+2025-0412,"Trisha Mae L. Evangelista",BSAIS,4,2.88,"PHP 20,001-35,000",None,10000.00
+2025-0413,"Nathaniel Jose D. Santos",BSA,1,1.24,"Above PHP 50,000",None,15000.00
+2025-0414,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.61,"PHP 20,001-35,000",Approved,0.00
+2025-0415,"Vincent Ryan P. Concepcion",BSIS,3,1.98,"PHP 10,000-20,000",Pending,20000.00
+2025-0416,"Michelle Ann G. Castillo",BSCRIM,4,2.35,"Above PHP 50,000",None,5000.00
+2025-0417,"Carlo Antonio C. Ocampo",BSTM,1,2.72,"PHP 20,001-35,000",None,10000.00
+2025-0418,"Jasmine Rose T. Villanueva",BSAIS,2,1.08,"Above PHP 50,000",None,15000.00
+2025-0419,"Jericho Vince N. Dizon",BSA,3,1.45,"PHP 20,001-35,000",Pending,20000.00
+2025-0420,"Patricia Mae F. Reyes",BSE-ENTREP,4,1.82,"PHP 10,000-20,000",Eligible,5000.00
+2025-0421,"Miguel Alfonso B. Soriano",BSIS,1,2.19,"Above PHP 50,000",None,5000.00
+2025-0422,"Angelica Mae S. Valdez",BSCRIM,2,2.56,"PHP 20,001-35,000",None,10000.00
+2025-0423,"Joshua Gabriel M. Navarro",BSTM,3,2.93,"Below PHP 10,000",None,15000.00
+2025-0424,"Katrina Anne E. Alvarez",BSAIS,4,1.29,"PHP 20,001-35,000",Eligible,15000.00
+2025-0425,"Kenneth Andrei A. Aquino",BSA,1,1.66,"Below PHP 10,000",Pending,20000.00
+2025-0426,"Nicole Angela R. Mercado",BSE-ENTREP,2,2.03,"Above PHP 50,000",None,5000.00
+2025-0427,"Bryan Matthew L. Mendoza",BSIS,3,2.40,"PHP 20,001-35,000",None,10000.00
+2025-0428,"Janelle Denise D. Magbanua",BSCRIM,4,2.77,"Below PHP 10,000",None,15000.00
+2025-0429,"Mark Angelo V. Aguilar",BSTM,1,1.13,"PHP 20,001-35,000",Approved,10000.00
+2025-0430,"Bea Pauline P. Torres",BSAIS,2,1.50,"Below PHP 10,000",Eligible,15000.00
+2025-0431,"Gabriel Lorenzo G. Cabrera",BSA,3,1.87,"Above PHP 50,000",None,5000.00
+2025-0432,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.24,"PHP 20,001-35,000",None,10000.00
+2025-0433,"Francis Xavier T. Manalo",BSIS,1,2.61,"Below PHP 10,000",None,15000.00
+2025-0434,"Maria Clara N. Bautista",BSCRIM,2,2.98,"PHP 35,001-50,000",None,20000.00
+2025-0435,"Rafael Luis F. Pangilinan",BSTM,3,1.34,"Below PHP 10,000",Approved,0.00
+2025-0436,"Danica Marie B. Dela Cruz",BSAIS,4,1.71,"PHP 35,001-50,000",None,5000.00
+2025-0437,"Kevin Patrick S. Salazar",BSA,1,2.08,"PHP 20,001-35,000",Pending,10000.00
+2025-0438,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.45,"Below PHP 10,000",None,15000.00
+2025-0439,"John Cedric E. Ramos",BSIS,3,2.82,"PHP 35,001-50,000",None,20000.00
+2025-0440,"Andrea Nicole A. Tolentino",BSCRIM,4,1.18,"Below PHP 10,000",Approved,0.00
+2025-0441,"Christian Paul R. Garcia",BSTM,1,1.55,"PHP 35,001-50,000",None,5000.00
+2025-0442,"Clarisse Faye L. Evangelista",BSAIS,2,1.92,"PHP 20,001-35,000",Eligible,15000.00
+2025-0443,"Daniel Francis D. Santos",BSA,3,2.29,"Below PHP 10,000",None,15000.00
+2025-0444,"Hannah Louise V. Pascual",BSE-ENTREP,4,2.66,"PHP 35,001-50,000",None,20000.00
+2025-0445,"Dominic Noel P. Concepcion",BSIS,1,1.02,"Below PHP 10,000",Approved,0.00
+2025-0446,"Camille Joy G. Castillo",BSCRIM,2,1.39,"PHP 35,001-50,000",None,5000.00
+2025-0447,"Paolo Enrico C. Ocampo",BSTM,3,1.76,"PHP 20,001-35,000",Pending,20000.00
+2025-0448,"Alyssa Bianca T. Villanueva",BSAIS,4,2.13,"Below PHP 10,000",Eligible,5000.00
+2025-0449,"Adrian Marco N. Dizon",BSA,1,2.50,"PHP 35,001-50,000",None,20000.00
+2025-0450,"Rhea Camille F. Reyes",BSE-ENTREP,2,2.87,"PHP 10,000-20,000",None,0.00
+2025-0451,"Juan Miguel B. Soriano",BSIS,3,1.23,"PHP 35,001-50,000",None,5000.00
+2025-0452,"Trisha Mae S. Valdez",BSCRIM,4,1.60,"PHP 10,000-20,000",Pending,20000.00
+2025-0453,"Nathaniel Jose M. Navarro",BSTM,1,1.97,"Below PHP 10,000",Pending,10000.00
+2025-0454,"Sophia Isabelle E. Alvarez",BSAIS,2,2.34,"PHP 35,001-50,000",None,20000.00
+2025-0455,"Vincent Ryan A. Aquino",BSA,3,2.71,"PHP 10,000-20,000",None,0.00
+2025-0456,"Michelle Ann R. Mercado",BSE-ENTREP,4,1.07,"PHP 35,001-50,000",None,5000.00
+2025-0457,"Carlo Antonio L. Mendoza",BSIS,1,1.44,"PHP 10,000-20,000",Approved,0.00
+2025-0458,"Jasmine Rose D. Magbanua",BSCRIM,2,1.81,"Below PHP 10,000",Eligible,15000.00
+2025-0459,"Jericho Vince V. Aguilar",BSTM,3,2.18,"PHP 35,001-50,000",None,20000.00
+2025-0460,"Patricia Mae P. Torres",BSAIS,4,2.55,"PHP 10,000-20,000",None,0.00
+2025-0461,"Miguel Alfonso G. Cabrera",BSA,1,2.92,"Above PHP 50,000",None,5000.00
+2025-0462,"Angelica Mae C. Fernandez",BSE-ENTREP,2,1.28,"PHP 10,000-20,000",Approved,0.00
+2025-0463,"Joshua Gabriel T. Manalo",BSIS,3,1.65,"Above PHP 50,000",None,15000.00
+2025-0464,"Katrina Anne N. Bautista",BSCRIM,4,2.02,"PHP 35,001-50,000",None,20000.00
+2025-0465,"Kenneth Andrei F. Pangilinan",BSTM,1,2.39,"PHP 10,000-20,000",None,0.00
+2025-0466,"Nicole Angela B. Dela Cruz",BSAIS,2,2.76,"Above PHP 50,000",None,5000.00
+2025-0467,"Bryan Matthew S. Salazar",BSA,3,1.12,"PHP 10,000-20,000",Approved,0.00
+2025-0468,"Janelle Denise M. Domingo",BSE-ENTREP,4,1.49,"Above PHP 50,000",None,15000.00
+2025-0469,"Mark Angelo E. Ramos",BSIS,1,1.86,"PHP 35,001-50,000",None,20000.00
+2025-0470,"Bea Pauline A. Tolentino",BSCRIM,2,2.23,"PHP 10,000-20,000",None,0.00
+2025-0471,"Gabriel Lorenzo R. Garcia",BSTM,3,2.60,"Above PHP 50,000",None,5000.00
+2025-0472,"Kristine Joy L. Evangelista",BSAIS,4,2.97,"PHP 20,001-35,000",None,10000.00
+2025-0473,"Francis Xavier D. Santos",BSA,1,1.33,"Above PHP 50,000",None,15000.00
+2025-0474,"Maria Clara V. Pascual",BSE-ENTREP,2,1.70,"PHP 20,001-35,000",Approved,0.00
+2025-0475,"Rafael Luis P. Concepcion",BSIS,3,2.07,"PHP 10,000-20,000",Pending,20000.00
+2025-0476,"Danica Marie G. Castillo",BSCRIM,4,2.44,"Above PHP 50,000",None,5000.00
+2025-0477,"Kevin Patrick C. Ocampo",BSTM,1,2.81,"PHP 20,001-35,000",None,10000.00
+2025-0478,"Stephanie Grace T. Villanueva",BSAIS,2,1.17,"Above PHP 50,000",None,15000.00
+2025-0479,"John Cedric N. Dizon",BSA,3,1.54,"PHP 20,001-35,000",Pending,20000.00
+2025-0480,"Andrea Nicole F. Reyes",BSE-ENTREP,4,1.91,"PHP 10,000-20,000",Eligible,5000.00
+2025-0481,"Christian Paul B. Soriano",BSIS,1,2.28,"Above PHP 50,000",None,5000.00
+2025-0482,"Clarisse Faye S. Valdez",BSCRIM,2,2.65,"PHP 20,001-35,000",None,10000.00
+2025-0483,"Daniel Francis M. Navarro",BSTM,3,1.01,"Above PHP 50,000",None,15000.00
+2025-0484,"Hannah Louise E. Alvarez",BSAIS,4,1.38,"PHP 20,001-35,000",Eligible,15000.00
+2025-0485,"Dominic Noel A. Aquino",BSA,1,1.75,"Below PHP 10,000",Pending,20000.00
+2025-0486,"Camille Joy R. Mercado",BSE-ENTREP,2,2.12,"Above PHP 50,000",None,5000.00
+2025-0487,"Paolo Enrico L. Mendoza",BSIS,3,2.49,"PHP 20,001-35,000",None,10000.00
+2025-0488,"Alyssa Bianca D. Magbanua",BSCRIM,4,2.86,"Below PHP 10,000",None,15000.00
+2025-0489,"Adrian Marco V. Aguilar",BSTM,1,1.22,"PHP 20,001-35,000",Approved,10000.00
+2025-0490,"Rhea Camille P. Torres",BSAIS,2,1.59,"Below PHP 10,000",Eligible,15000.00
+2025-0491,"Juan Miguel G. Cabrera",BSA,3,1.96,"Above PHP 50,000",None,5000.00
+2025-0492,"Trisha Mae C. Fernandez",BSE-ENTREP,4,2.33,"PHP 20,001-35,000",None,10000.00
+2025-0493,"Nathaniel Jose T. Manalo",BSIS,1,2.70,"Below PHP 10,000",None,15000.00
+2025-0494,"Sophia Isabelle N. Bautista",BSCRIM,2,1.06,"PHP 20,001-35,000",Pending,20000.00
+2025-0495,"Vincent Ryan F. Pangilinan",BSTM,3,1.43,"Below PHP 10,000",Approved,0.00
+2025-0496,"Michelle Ann B. Dela Cruz",BSAIS,4,1.80,"Above PHP 50,000",None,5000.00
+2025-0497,"Carlo Antonio S. Salazar",BSA,1,2.17,"PHP 20,001-35,000",None,10000.00
+2025-0498,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.54,"Below PHP 10,000",None,15000.00
+2025-0499,"Jericho Vince E. Ramos",BSIS,3,2.91,"PHP 35,001-50,000",None,20000.00
+2025-0500,"Patricia Mae A. Tolentino",BSCRIM,4,1.27,"Below PHP 10,000",Approved,0.00
+2025-0501,"Miguel Alfonso R. Garcia",BSTM,1,1.64,"PHP 35,001-50,000",None,5000.00
+2025-0502,"Angelica Mae L. Evangelista",BSAIS,2,2.01,"PHP 20,001-35,000",Eligible,15000.00
+2025-0503,"Joshua Gabriel D. Santos",BSA,3,2.38,"Below PHP 10,000",None,15000.00
+2025-0504,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.75,"PHP 35,001-50,000",None,20000.00
+2025-0505,"Kenneth Andrei P. Concepcion",BSIS,1,1.11,"Below PHP 10,000",Approved,0.00
+2025-0506,"Nicole Angela G. Castillo",BSCRIM,2,1.48,"PHP 35,001-50,000",None,5000.00
+2025-0507,"Bryan Matthew C. Ocampo",BSTM,3,1.85,"PHP 20,001-35,000",Pending,20000.00
+2025-0508,"Janelle Denise T. Villanueva",BSAIS,4,2.22,"Below PHP 10,000",None,15000.00
+2025-0509,"Mark Angelo N. Dizon",BSA,1,2.59,"PHP 35,001-50,000",None,20000.00
+2025-0510,"Bea Pauline F. Reyes",BSE-ENTREP,2,2.96,"PHP 10,000-20,000",None,0.00
+2025-0511,"Gabriel Lorenzo B. Soriano",BSIS,3,1.32,"PHP 35,001-50,000",None,5000.00
+2025-0512,"Kristine Joy S. Valdez",BSCRIM,4,1.69,"PHP 10,000-20,000",Pending,20000.00
+2025-0513,"Francis Xavier M. Navarro",BSTM,1,2.06,"Below PHP 10,000",Pending,10000.00
+2025-0514,"Maria Clara E. Alvarez",BSAIS,2,2.43,"PHP 35,001-50,000",None,20000.00
+2025-0515,"Rafael Luis A. Aquino",BSA,3,2.80,"PHP 10,000-20,000",None,0.00
+2025-0516,"Danica Marie R. Mercado",BSE-ENTREP,4,1.16,"PHP 35,001-50,000",None,5000.00
+2025-0517,"Kevin Patrick L. Mendoza",BSIS,1,1.53,"PHP 10,000-20,000",Eligible,15000.00
+2025-0518,"Stephanie Grace D. Magbanua",BSCRIM,2,1.90,"Below PHP 10,000",Eligible,15000.00
+2025-0519,"John Cedric V. Aguilar",BSTM,3,2.27,"PHP 35,001-50,000",None,20000.00
+2025-0520,"Andrea Nicole P. Torres",BSAIS,4,2.64,"PHP 10,000-20,000",None,0.00
+2025-0521,"Christian Paul G. Cabrera",BSA,1,1.00,"PHP 35,001-50,000",None,5000.00
+2025-0522,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.37,"PHP 10,000-20,000",Approved,0.00
+2025-0523,"Daniel Francis T. Manalo",BSIS,3,1.74,"Above PHP 50,000",None,15000.00
+2025-0524,"Hannah Louise N. Bautista",BSCRIM,4,2.11,"PHP 35,001-50,000",None,20000.00
+2025-0525,"Dominic Noel F. Pangilinan",BSTM,1,2.48,"PHP 10,000-20,000",None,0.00
+2025-0526,"Camille Joy B. Dela Cruz",BSAIS,2,2.85,"Above PHP 50,000",None,5000.00
+2025-0527,"Paolo Enrico S. Salazar",BSA,3,1.21,"PHP 10,000-20,000",Approved,0.00
+2025-0528,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.58,"Above PHP 50,000",None,15000.00
+2025-0529,"Adrian Marco E. Ramos",BSIS,1,1.95,"PHP 35,001-50,000",None,20000.00
+2025-0530,"Rhea Camille A. Tolentino",BSCRIM,2,2.32,"PHP 10,000-20,000",None,0.00
+2025-0531,"Juan Miguel R. Garcia",BSTM,3,2.69,"Above PHP 50,000",None,5000.00
+2025-0532,"Trisha Mae L. Evangelista",BSAIS,4,1.05,"PHP 10,000-20,000",Approved,0.00
+2025-0533,"Nathaniel Jose D. Santos",BSA,1,1.42,"Above PHP 50,000",None,15000.00
+2025-0534,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.79,"PHP 35,001-50,000",None,20000.00
+2025-0535,"Vincent Ryan P. Concepcion",BSIS,3,2.16,"PHP 10,000-20,000",None,0.00
+2025-0536,"Michelle Ann G. Castillo",BSCRIM,4,2.53,"Above PHP 50,000",None,5000.00
+2025-0537,"Carlo Antonio C. Ocampo",BSTM,1,2.90,"PHP 20,001-35,000",None,10000.00
+2025-0538,"Jasmine Rose T. Villanueva",BSAIS,2,1.26,"Above PHP 50,000",None,15000.00
+2025-0539,"Jericho Vince N. Dizon",BSA,3,1.63,"PHP 20,001-35,000",Pending,20000.00
+2025-0540,"Patricia Mae F. Reyes",BSE-ENTREP,4,2.00,"PHP 10,000-20,000",Eligible,5000.00
+2025-0541,"Miguel Alfonso B. Soriano",BSIS,1,2.37,"Above PHP 50,000",None,5000.00
+2025-0542,"Angelica Mae S. Valdez",BSCRIM,2,2.74,"PHP 20,001-35,000",None,10000.00
+2025-0543,"Joshua Gabriel M. Navarro",BSTM,3,1.10,"Above PHP 50,000",None,15000.00
+2025-0544,"Katrina Anne E. Alvarez",BSAIS,4,1.47,"PHP 20,001-35,000",Eligible,15000.00
+2025-0545,"Kenneth Andrei A. Aquino",BSA,1,1.84,"PHP 10,000-20,000",Pending,10000.00
+2025-0546,"Nicole Angela R. Mercado",BSE-ENTREP,2,2.21,"Above PHP 50,000",None,5000.00
+2025-0547,"Bryan Matthew L. Mendoza",BSIS,3,2.58,"PHP 20,001-35,000",None,10000.00
+2025-0548,"Janelle Denise D. Magbanua",BSCRIM,4,2.95,"Below PHP 10,000",None,15000.00
+2025-0549,"Mark Angelo V. Aguilar",BSTM,1,1.31,"PHP 20,001-35,000",Approved,10000.00
+2025-0550,"Bea Pauline P. Torres",BSAIS,2,1.68,"Below PHP 10,000",Eligible,15000.00
+2025-0551,"Gabriel Lorenzo G. Cabrera",BSA,3,2.05,"Above PHP 50,000",None,5000.00
+2025-0552,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.42,"PHP 20,001-35,000",None,10000.00
+2025-0553,"Francis Xavier T. Manalo",BSIS,1,2.79,"Below PHP 10,000",None,15000.00
+2025-0554,"Maria Clara N. Bautista",BSCRIM,2,1.15,"PHP 20,001-35,000",Pending,20000.00
+2025-0555,"Rafael Luis F. Pangilinan",BSTM,3,1.52,"Below PHP 10,000",Approved,10000.00
+2025-0556,"Danica Marie B. Dela Cruz",BSAIS,4,1.89,"Above PHP 50,000",None,5000.00
+2025-0557,"Kevin Patrick S. Salazar",BSA,1,2.26,"PHP 20,001-35,000",None,10000.00
+2025-0558,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.63,"Below PHP 10,000",None,15000.00
+2025-0559,"John Cedric E. Ramos",BSIS,3,3.00,"PHP 35,001-50,000",None,20000.00
+2025-0560,"Andrea Nicole A. Tolentino",BSCRIM,4,1.36,"Below PHP 10,000",Approved,0.00
+2025-0561,"Christian Paul R. Garcia",BSTM,1,1.73,"PHP 35,001-50,000",None,5000.00
+2025-0562,"Clarisse Faye L. Evangelista",BSAIS,2,2.10,"PHP 20,001-35,000",Eligible,15000.00
+2025-0563,"Daniel Francis D. Santos",BSA,3,2.47,"Below PHP 10,000",None,15000.00
+2025-0564,"Hannah Louise V. Pascual",BSE-ENTREP,4,2.84,"PHP 35,001-50,000",None,20000.00
+2025-0565,"Dominic Noel P. Concepcion",BSIS,1,1.20,"Below PHP 10,000",Approved,0.00
+2025-0566,"Camille Joy G. Castillo",BSCRIM,2,1.57,"PHP 35,001-50,000",None,5000.00
+2025-0567,"Paolo Enrico C. Ocampo",BSTM,3,1.94,"PHP 20,001-35,000",Pending,20000.00
+2025-0568,"Alyssa Bianca T. Villanueva",BSAIS,4,2.31,"Below PHP 10,000",None,15000.00
+2025-0569,"Adrian Marco N. Dizon",BSA,1,2.68,"PHP 35,001-50,000",None,20000.00
+2025-0570,"Rhea Camille F. Reyes",BSE-ENTREP,2,1.04,"Below PHP 10,000",Approved,0.00
+2025-0571,"Juan Miguel B. Soriano",BSIS,3,1.41,"PHP 35,001-50,000",None,5000.00
+2025-0572,"Trisha Mae S. Valdez",BSCRIM,4,1.78,"PHP 20,001-35,000",Eligible,5000.00
+2025-0573,"Nathaniel Jose M. Navarro",BSTM,1,2.15,"Below PHP 10,000",Pending,10000.00
+2025-0574,"Sophia Isabelle E. Alvarez",BSAIS,2,2.52,"PHP 35,001-50,000",None,20000.00
+2025-0575,"Vincent Ryan A. Aquino",BSA,3,2.89,"PHP 10,000-20,000",None,0.00
+2025-0576,"Michelle Ann R. Mercado",BSE-ENTREP,4,1.25,"PHP 35,001-50,000",None,5000.00
+2025-0577,"Carlo Antonio L. Mendoza",BSIS,1,1.62,"PHP 10,000-20,000",Eligible,15000.00
+2025-0578,"Jasmine Rose D. Magbanua",BSCRIM,2,1.99,"Below PHP 10,000",Eligible,15000.00
+2025-0579,"Jericho Vince V. Aguilar",BSTM,3,2.36,"PHP 35,001-50,000",None,20000.00
+2025-0580,"Patricia Mae P. Torres",BSAIS,4,2.73,"PHP 10,000-20,000",None,0.00
+2025-0581,"Miguel Alfonso G. Cabrera",BSA,1,1.09,"PHP 35,001-50,000",None,5000.00
+2025-0582,"Angelica Mae C. Fernandez",BSE-ENTREP,2,1.46,"PHP 10,000-20,000",Approved,0.00
+2025-0583,"Joshua Gabriel T. Manalo",BSIS,3,1.83,"Below PHP 10,000",Pending,20000.00
+2025-0584,"Katrina Anne N. Bautista",BSCRIM,4,2.20,"PHP 35,001-50,000",None,20000.00
+2025-0585,"Kenneth Andrei F. Pangilinan",BSTM,1,2.57,"PHP 10,000-20,000",None,0.00
+2025-0586,"Nicole Angela B. Dela Cruz",BSAIS,2,2.94,"Above PHP 50,000",None,5000.00
+2025-0587,"Bryan Matthew S. Salazar",BSA,3,1.30,"PHP 10,000-20,000",Approved,0.00
+2025-0588,"Janelle Denise M. Domingo",BSE-ENTREP,4,1.67,"Above PHP 50,000",None,15000.00
+2025-0589,"Mark Angelo E. Ramos",BSIS,1,2.04,"PHP 35,001-50,000",None,20000.00
+2025-0590,"Bea Pauline A. Tolentino",BSCRIM,2,2.41,"PHP 10,000-20,000",None,0.00
+2025-0591,"Gabriel Lorenzo R. Garcia",BSTM,3,2.78,"Above PHP 50,000",None,5000.00
+2025-0592,"Kristine Joy L. Evangelista",BSAIS,4,1.14,"PHP 10,000-20,000",Approved,0.00
+2025-0593,"Francis Xavier D. Santos",BSA,1,1.51,"Above PHP 50,000",None,15000.00
+2025-0594,"Maria Clara V. Pascual",BSE-ENTREP,2,1.88,"PHP 35,001-50,000",None,20000.00
+2025-0595,"Rafael Luis P. Concepcion",BSIS,3,2.25,"PHP 10,000-20,000",None,0.00
+2025-0596,"Danica Marie G. Castillo",BSCRIM,4,2.62,"Above PHP 50,000",None,5000.00
+2025-0597,"Kevin Patrick C. Ocampo",BSTM,1,2.99,"PHP 20,001-35,000",None,10000.00
+2025-0598,"Stephanie Grace T. Villanueva",BSAIS,2,1.35,"Above PHP 50,000",None,15000.00
+2025-0599,"John Cedric N. Dizon",BSA,3,1.72,"PHP 20,001-35,000",Pending,20000.00
+2025-0600,"Andrea Nicole F. Reyes",BSE-ENTREP,4,2.09,"PHP 10,000-20,000",Eligible,5000.00
+2025-0601,"Christian Paul B. Soriano",BSIS,1,2.46,"Above PHP 50,000",None,5000.00
+2025-0602,"Clarisse Faye S. Valdez",BSCRIM,2,2.83,"PHP 20,001-35,000",None,10000.00
+2025-0603,"Daniel Francis M. Navarro",BSTM,3,1.19,"Above PHP 50,000",None,15000.00
+2025-0604,"Hannah Louise E. Alvarez",BSAIS,4,1.56,"PHP 20,001-35,000",Eligible,15000.00
+2025-0605,"Dominic Noel A. Aquino",BSA,1,1.93,"PHP 10,000-20,000",Pending,10000.00
+2025-0606,"Camille Joy R. Mercado",BSE-ENTREP,2,2.30,"Above PHP 50,000",None,5000.00
+2025-0607,"Paolo Enrico L. Mendoza",BSIS,3,2.67,"PHP 20,001-35,000",None,10000.00
+2025-0608,"Alyssa Bianca D. Magbanua",BSCRIM,4,1.03,"Above PHP 50,000",None,15000.00
+2025-0609,"Adrian Marco V. Aguilar",BSTM,1,1.40,"PHP 20,001-35,000",Approved,10000.00
+2025-0610,"Rhea Camille P. Torres",BSAIS,2,1.77,"PHP 10,000-20,000",Eligible,15000.00
+2025-0611,"Juan Miguel G. Cabrera",BSA,3,2.14,"Above PHP 50,000",None,5000.00
+2025-0612,"Trisha Mae C. Fernandez",BSE-ENTREP,4,2.51,"PHP 20,001-35,000",None,10000.00
+2025-0613,"Nathaniel Jose T. Manalo",BSIS,1,2.88,"Below PHP 10,000",None,15000.00
+2025-0614,"Sophia Isabelle N. Bautista",BSCRIM,2,1.24,"PHP 20,001-35,000",Pending,20000.00
+2025-0615,"Vincent Ryan F. Pangilinan",BSTM,3,1.61,"Below PHP 10,000",Approved,10000.00
+2025-0616,"Michelle Ann B. Dela Cruz",BSAIS,4,1.98,"Above PHP 50,000",None,5000.00
+2025-0617,"Carlo Antonio S. Salazar",BSA,1,2.35,"PHP 20,001-35,000",None,10000.00
+2025-0618,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.72,"Below PHP 10,000",None,15000.00
+2025-0619,"Jericho Vince E. Ramos",BSIS,3,1.08,"PHP 20,001-35,000",Eligible,15000.00
+2025-0620,"Patricia Mae A. Tolentino",BSCRIM,4,1.45,"Below PHP 10,000",Approved,0.00
+2025-0621,"Miguel Alfonso R. Garcia",BSTM,1,1.82,"Above PHP 50,000",None,5000.00
+2025-0622,"Angelica Mae L. Evangelista",BSAIS,2,2.19,"PHP 20,001-35,000",None,10000.00
+2025-0623,"Joshua Gabriel D. Santos",BSA,3,2.56,"Below PHP 10,000",None,15000.00
+2025-0624,"Katrina Anne V. Pascual",BSE-ENTREP,4,2.93,"PHP 35,001-50,000",None,20000.00
+2025-0625,"Kenneth Andrei P. Concepcion",BSIS,1,1.29,"Below PHP 10,000",Approved,0.00
+2025-0626,"Nicole Angela G. Castillo",BSCRIM,2,1.66,"PHP 35,001-50,000",None,5000.00
+2025-0627,"Bryan Matthew C. Ocampo",BSTM,3,2.03,"PHP 20,001-35,000",Pending,20000.00
+2025-0628,"Janelle Denise T. Villanueva",BSAIS,4,2.40,"Below PHP 10,000",None,15000.00
+2025-0629,"Mark Angelo N. Dizon",BSA,1,2.77,"PHP 35,001-50,000",None,20000.00
+2025-0630,"Bea Pauline F. Reyes",BSE-ENTREP,2,1.13,"Below PHP 10,000",Approved,0.00
+2025-0631,"Gabriel Lorenzo B. Soriano",BSIS,3,1.50,"PHP 35,001-50,000",None,5000.00
+2025-0632,"Kristine Joy S. Valdez",BSCRIM,4,1.87,"PHP 20,001-35,000",Eligible,5000.00
+2025-0633,"Francis Xavier M. Navarro",BSTM,1,2.24,"Below PHP 10,000",None,15000.00
+2025-0634,"Maria Clara E. Alvarez",BSAIS,2,2.61,"PHP 35,001-50,000",None,20000.00
+2025-0635,"Rafael Luis A. Aquino",BSA,3,2.98,"PHP 10,000-20,000",None,0.00
+2025-0636,"Danica Marie R. Mercado",BSE-ENTREP,4,1.34,"PHP 35,001-50,000",None,5000.00
+2025-0637,"Kevin Patrick L. Mendoza",BSIS,1,1.71,"PHP 10,000-20,000",Eligible,15000.00
+2025-0638,"Stephanie Grace D. Magbanua",BSCRIM,2,2.08,"Below PHP 10,000",Eligible,15000.00
+2025-0639,"John Cedric V. Aguilar",BSTM,3,2.45,"PHP 35,001-50,000",None,20000.00
+2025-0640,"Andrea Nicole P. Torres",BSAIS,4,2.82,"PHP 10,000-20,000",None,0.00
+2025-0641,"Christian Paul G. Cabrera",BSA,1,1.18,"PHP 35,001-50,000",None,5000.00
+2025-0642,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.55,"PHP 10,000-20,000",Approved,0.00
+2025-0643,"Daniel Francis T. Manalo",BSIS,3,1.92,"Below PHP 10,000",Pending,20000.00
+2025-0644,"Hannah Louise N. Bautista",BSCRIM,4,2.29,"PHP 35,001-50,000",None,20000.00
+2025-0645,"Dominic Noel F. Pangilinan",BSTM,1,2.66,"PHP 10,000-20,000",None,0.00
+2025-0646,"Camille Joy B. Dela Cruz",BSAIS,2,1.02,"PHP 35,001-50,000",None,5000.00
+2025-0647,"Paolo Enrico S. Salazar",BSA,3,1.39,"PHP 10,000-20,000",Approved,0.00
+2025-0648,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.76,"Below PHP 10,000",Eligible,5000.00
+2025-0649,"Adrian Marco E. Ramos",BSIS,1,2.13,"PHP 35,001-50,000",None,20000.00
+2025-0650,"Rhea Camille A. Tolentino",BSCRIM,2,2.50,"PHP 10,000-20,000",None,0.00
+2025-0651,"Juan Miguel R. Garcia",BSTM,3,2.87,"Above PHP 50,000",None,5000.00
+2025-0652,"Trisha Mae L. Evangelista",BSAIS,4,1.23,"PHP 10,000-20,000",Approved,0.00
+2025-0653,"Nathaniel Jose D. Santos",BSA,1,1.60,"Above PHP 50,000",None,15000.00
+2025-0654,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,1.97,"PHP 35,001-50,000",None,20000.00
+2025-0655,"Vincent Ryan P. Concepcion",BSIS,3,2.34,"PHP 10,000-20,000",None,0.00
+2025-0656,"Michelle Ann G. Castillo",BSCRIM,4,2.71,"Above PHP 50,000",None,5000.00
+2025-0657,"Carlo Antonio C. Ocampo",BSTM,1,1.07,"PHP 10,000-20,000",Approved,0.00
+2025-0658,"Jasmine Rose T. Villanueva",BSAIS,2,1.44,"Above PHP 50,000",None,15000.00
+2025-0659,"Jericho Vince N. Dizon",BSA,3,1.81,"PHP 35,001-50,000",None,20000.00
+2025-0660,"Patricia Mae F. Reyes",BSE-ENTREP,4,2.18,"PHP 10,000-20,000",None,0.00
+2025-0661,"Miguel Alfonso B. Soriano",BSIS,1,2.55,"Above PHP 50,000",None,5000.00
+2025-0662,"Angelica Mae S. Valdez",BSCRIM,2,2.92,"PHP 20,001-35,000",None,10000.00
+2025-0663,"Joshua Gabriel M. Navarro",BSTM,3,1.28,"Above PHP 50,000",None,15000.00
+2025-0664,"Katrina Anne E. Alvarez",BSAIS,4,1.65,"PHP 20,001-35,000",Eligible,15000.00
+2025-0665,"Kenneth Andrei A. Aquino",BSA,1,2.02,"PHP 10,000-20,000",Pending,10000.00
+2025-0666,"Nicole Angela R. Mercado",BSE-ENTREP,2,2.39,"Above PHP 50,000",None,5000.00
+2025-0667,"Bryan Matthew L. Mendoza",BSIS,3,2.76,"PHP 20,001-35,000",None,10000.00
+2025-0668,"Janelle Denise D. Magbanua",BSCRIM,4,1.12,"Above PHP 50,000",None,15000.00
+2025-0669,"Mark Angelo V. Aguilar",BSTM,1,1.49,"PHP 20,001-35,000",Approved,10000.00
+2025-0670,"Bea Pauline P. Torres",BSAIS,2,1.86,"PHP 10,000-20,000",Eligible,15000.00
+2025-0671,"Gabriel Lorenzo G. Cabrera",BSA,3,2.23,"Above PHP 50,000",None,5000.00
+2025-0672,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.60,"PHP 20,001-35,000",None,10000.00
+2025-0673,"Francis Xavier T. Manalo",BSIS,1,2.97,"Below PHP 10,000",None,15000.00
+2025-0674,"Maria Clara N. Bautista",BSCRIM,2,1.33,"PHP 20,001-35,000",Pending,20000.00
+2025-0675,"Rafael Luis F. Pangilinan",BSTM,3,1.70,"Below PHP 10,000",Approved,10000.00
+2025-0676,"Danica Marie B. Dela Cruz",BSAIS,4,2.07,"Above PHP 50,000",None,5000.00
+2025-0677,"Kevin Patrick S. Salazar",BSA,1,2.44,"PHP 20,001-35,000",None,10000.00
+2025-0678,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.81,"Below PHP 10,000",None,15000.00
+2025-0679,"John Cedric E. Ramos",BSIS,3,1.17,"PHP 20,001-35,000",Eligible,15000.00
+2025-0680,"Andrea Nicole A. Tolentino",BSCRIM,4,1.54,"Below PHP 10,000",Pending,20000.00
+2025-0681,"Christian Paul R. Garcia",BSTM,1,1.91,"Above PHP 50,000",None,5000.00
+2025-0682,"Clarisse Faye L. Evangelista",BSAIS,2,2.28,"PHP 20,001-35,000",None,10000.00
+2025-0683,"Daniel Francis D. Santos",BSA,3,2.65,"Below PHP 10,000",None,15000.00
+2025-0684,"Hannah Louise V. Pascual",BSE-ENTREP,4,1.01,"PHP 20,001-35,000",Approved,0.00
+2025-0685,"Dominic Noel P. Concepcion",BSIS,1,1.38,"Below PHP 10,000",Approved,0.00
+2025-0686,"Camille Joy G. Castillo",BSCRIM,2,1.75,"PHP 35,001-50,000",None,5000.00
+2025-0687,"Paolo Enrico C. Ocampo",BSTM,3,2.12,"PHP 20,001-35,000",Pending,20000.00
+2025-0688,"Alyssa Bianca T. Villanueva",BSAIS,4,2.49,"Below PHP 10,000",None,15000.00
+2025-0689,"Adrian Marco N. Dizon",BSA,1,2.86,"PHP 35,001-50,000",None,20000.00
+2025-0690,"Rhea Camille F. Reyes",BSE-ENTREP,2,1.22,"Below PHP 10,000",Approved,0.00
+2025-0691,"Juan Miguel B. Soriano",BSIS,3,1.59,"PHP 35,001-50,000",None,5000.00
+2025-0692,"Trisha Mae S. Valdez",BSCRIM,4,1.96,"PHP 20,001-35,000",Eligible,5000.00
+2025-0693,"Nathaniel Jose M. Navarro",BSTM,1,2.33,"Below PHP 10,000",None,15000.00
+2025-0694,"Sophia Isabelle E. Alvarez",BSAIS,2,2.70,"PHP 35,001-50,000",None,20000.00
+2025-0695,"Vincent Ryan A. Aquino",BSA,3,1.06,"Below PHP 10,000",Approved,0.00
+2025-0696,"Michelle Ann R. Mercado",BSE-ENTREP,4,1.43,"PHP 35,001-50,000",None,5000.00
+2025-0697,"Carlo Antonio L. Mendoza",BSIS,1,1.80,"PHP 20,001-35,000",Pending,10000.00
+2025-0698,"Jasmine Rose D. Magbanua",BSCRIM,2,2.17,"Below PHP 10,000",None,15000.00
+2025-0699,"Jericho Vince V. Aguilar",BSTM,3,2.54,"PHP 35,001-50,000",None,20000.00
+2025-0700,"Patricia Mae P. Torres",BSAIS,4,2.91,"PHP 10,000-20,000",None,0.00
+2025-0701,"Miguel Alfonso G. Cabrera",BSA,1,1.27,"PHP 35,001-50,000",None,5000.00
+2025-0702,"Angelica Mae C. Fernandez",BSE-ENTREP,2,1.64,"PHP 10,000-20,000",Approved,0.00
+2025-0703,"Joshua Gabriel T. Manalo",BSIS,3,2.01,"Below PHP 10,000",Pending,20000.00
+2025-0704,"Katrina Anne N. Bautista",BSCRIM,4,2.38,"PHP 35,001-50,000",None,20000.00
+2025-0705,"Kenneth Andrei F. Pangilinan",BSTM,1,2.75,"PHP 10,000-20,000",None,0.00
+2025-0706,"Nicole Angela B. Dela Cruz",BSAIS,2,1.11,"PHP 35,001-50,000",None,5000.00
+2025-0707,"Bryan Matthew S. Salazar",BSA,3,1.48,"PHP 10,000-20,000",Pending,20000.00
+2025-0708,"Janelle Denise M. Domingo",BSE-ENTREP,4,1.85,"Below PHP 10,000",Eligible,5000.00
+2025-0709,"Mark Angelo E. Ramos",BSIS,1,2.22,"PHP 35,001-50,000",None,20000.00
+2025-0710,"Bea Pauline A. Tolentino",BSCRIM,2,2.59,"PHP 10,000-20,000",None,0.00
+2025-0711,"Gabriel Lorenzo R. Garcia",BSTM,3,2.96,"Above PHP 50,000",None,5000.00
+2025-0712,"Kristine Joy L. Evangelista",BSAIS,4,1.32,"PHP 10,000-20,000",Approved,0.00
+2025-0713,"Francis Xavier D. Santos",BSA,1,1.69,"Above PHP 50,000",None,15000.00
+2025-0714,"Maria Clara V. Pascual",BSE-ENTREP,2,2.06,"PHP 35,001-50,000",None,20000.00
+2025-0715,"Rafael Luis P. Concepcion",BSIS,3,2.43,"PHP 10,000-20,000",None,0.00
+2025-0716,"Danica Marie G. Castillo",BSCRIM,4,2.80,"Above PHP 50,000",None,5000.00
+2025-0717,"Kevin Patrick C. Ocampo",BSTM,1,1.16,"PHP 10,000-20,000",Approved,0.00
+2025-0718,"Stephanie Grace T. Villanueva",BSAIS,2,1.53,"Above PHP 50,000",None,15000.00
+2025-0719,"John Cedric N. Dizon",BSA,3,1.90,"PHP 35,001-50,000",None,20000.00
+2025-0720,"Andrea Nicole F. Reyes",BSE-ENTREP,4,2.27,"PHP 10,000-20,000",None,0.00
+2025-0721,"Christian Paul B. Soriano",BSIS,1,2.64,"Above PHP 50,000",None,5000.00
+2025-0722,"Clarisse Faye S. Valdez",BSCRIM,2,1.00,"PHP 10,000-20,000",Approved,0.00
+2025-0723,"Daniel Francis M. Navarro",BSTM,3,1.37,"Above PHP 50,000",None,15000.00
+2025-0724,"Hannah Louise E. Alvarez",BSAIS,4,1.74,"PHP 20,001-35,000",Eligible,15000.00
+2025-0725,"Dominic Noel A. Aquino",BSA,1,2.11,"PHP 10,000-20,000",Pending,10000.00
+2025-0726,"Camille Joy R. Mercado",BSE-ENTREP,2,2.48,"Above PHP 50,000",None,5000.00
+2025-0727,"Paolo Enrico L. Mendoza",BSIS,3,2.85,"PHP 20,001-35,000",None,10000.00
+2025-0728,"Alyssa Bianca D. Magbanua",BSCRIM,4,1.21,"Above PHP 50,000",None,15000.00
+2025-0729,"Adrian Marco V. Aguilar",BSTM,1,1.58,"PHP 20,001-35,000",Approved,10000.00
+2025-0730,"Rhea Camille P. Torres",BSAIS,2,1.95,"PHP 10,000-20,000",Eligible,15000.00
+2025-0731,"Juan Miguel G. Cabrera",BSA,3,2.32,"Above PHP 50,000",None,5000.00
+2025-0732,"Trisha Mae C. Fernandez",BSE-ENTREP,4,2.69,"PHP 20,001-35,000",None,10000.00
+2025-0733,"Nathaniel Jose T. Manalo",BSIS,1,1.05,"Above PHP 50,000",None,15000.00
+2025-0734,"Sophia Isabelle N. Bautista",BSCRIM,2,1.42,"PHP 20,001-35,000",Pending,20000.00
+2025-0735,"Vincent Ryan F. Pangilinan",BSTM,3,1.79,"PHP 10,000-20,000",Pending,20000.00
+2025-0736,"Michelle Ann B. Dela Cruz",BSAIS,4,2.16,"Above PHP 50,000",None,5000.00
+2025-0737,"Carlo Antonio S. Salazar",BSA,1,2.53,"PHP 20,001-35,000",None,10000.00
+2025-0738,"Jasmine Rose M. Domingo",BSE-ENTREP,2,2.90,"Below PHP 10,000",None,15000.00
+2025-0739,"Jericho Vince E. Ramos",BSIS,3,1.26,"PHP 20,001-35,000",Eligible,15000.00
+2025-0740,"Patricia Mae A. Tolentino",BSCRIM,4,1.63,"Below PHP 10,000",Pending,20000.00
+2025-0741,"Miguel Alfonso R. Garcia",BSTM,1,2.00,"Above PHP 50,000",None,5000.00
+2025-0742,"Angelica Mae L. Evangelista",BSAIS,2,2.37,"PHP 20,001-35,000",None,10000.00
+2025-0743,"Joshua Gabriel D. Santos",BSA,3,2.74,"Below PHP 10,000",None,15000.00
+2025-0744,"Katrina Anne V. Pascual",BSE-ENTREP,4,1.10,"PHP 20,001-35,000",Approved,0.00
+2025-0745,"Kenneth Andrei P. Concepcion",BSIS,1,1.47,"Below PHP 10,000",Eligible,15000.00
+2025-0746,"Nicole Angela G. Castillo",BSCRIM,2,1.84,"Above PHP 50,000",None,5000.00
+2025-0747,"Bryan Matthew C. Ocampo",BSTM,3,2.21,"PHP 20,001-35,000",None,10000.00
+2025-0748,"Janelle Denise T. Villanueva",BSAIS,4,2.58,"Below PHP 10,000",None,15000.00
+2025-0749,"Mark Angelo N. Dizon",BSA,1,2.95,"PHP 35,001-50,000",None,20000.00
+2025-0750,"Bea Pauline F. Reyes",BSE-ENTREP,2,1.31,"Below PHP 10,000",Approved,0.00
+2025-0751,"Gabriel Lorenzo B. Soriano",BSIS,3,1.68,"PHP 35,001-50,000",None,5000.00
+2025-0752,"Kristine Joy S. Valdez",BSCRIM,4,2.05,"PHP 20,001-35,000",Eligible,5000.00
+2025-0753,"Francis Xavier M. Navarro",BSTM,1,2.42,"Below PHP 10,000",None,15000.00
+2025-0754,"Maria Clara E. Alvarez",BSAIS,2,2.79,"PHP 35,001-50,000",None,20000.00
+2025-0755,"Rafael Luis A. Aquino",BSA,3,1.15,"Below PHP 10,000",Approved,0.00
+2025-0756,"Danica Marie R. Mercado",BSE-ENTREP,4,1.52,"PHP 35,001-50,000",None,5000.00
+2025-0757,"Kevin Patrick L. Mendoza",BSIS,1,1.89,"PHP 20,001-35,000",Pending,10000.00
+2025-0758,"Stephanie Grace D. Magbanua",BSCRIM,2,2.26,"Below PHP 10,000",None,15000.00
+2025-0759,"John Cedric V. Aguilar",BSTM,3,2.63,"PHP 35,001-50,000",None,20000.00
+2025-0760,"Andrea Nicole P. Torres",BSAIS,4,3.00,"PHP 10,000-20,000",None,0.00
+2025-0761,"Christian Paul G. Cabrera",BSA,1,1.36,"PHP 35,001-50,000",None,5000.00
+2025-0762,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.73,"PHP 10,000-20,000",Approved,0.00
+2025-0763,"Daniel Francis T. Manalo",BSIS,3,2.10,"Below PHP 10,000",Pending,20000.00
+2025-0764,"Hannah Louise N. Bautista",BSCRIM,4,2.47,"PHP 35,001-50,000",None,20000.00
+2025-0765,"Dominic Noel F. Pangilinan",BSTM,1,2.84,"PHP 10,000-20,000",None,0.00
+2025-0766,"Camille Joy B. Dela Cruz",BSAIS,2,1.20,"PHP 35,001-50,000",None,5000.00
+2025-0767,"Paolo Enrico S. Salazar",BSA,3,1.57,"PHP 10,000-20,000",Pending,20000.00
+2025-0768,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,1.94,"Below PHP 10,000",Eligible,5000.00
+2025-0769,"Adrian Marco E. Ramos",BSIS,1,2.31,"PHP 35,001-50,000",None,20000.00
+2025-0770,"Rhea Camille A. Tolentino",BSCRIM,2,2.68,"PHP 10,000-20,000",None,0.00
+2025-0771,"Juan Miguel R. Garcia",BSTM,3,1.04,"PHP 35,001-50,000",None,5000.00
+2025-0772,"Trisha Mae L. Evangelista",BSAIS,4,1.41,"PHP 10,000-20,000",Approved,0.00
+2025-0773,"Nathaniel Jose D. Santos",BSA,1,1.78,"Below PHP 10,000",Pending,10000.00
+2025-0774,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,2.15,"PHP 35,001-50,000",None,20000.00
+2025-0775,"Vincent Ryan P. Concepcion",BSIS,3,2.52,"PHP 10,000-20,000",None,0.00
+2025-0776,"Michelle Ann G. Castillo",BSCRIM,4,2.89,"Above PHP 50,000",None,5000.00
+2025-0777,"Carlo Antonio C. Ocampo",BSTM,1,1.25,"PHP 10,000-20,000",Approved,0.00
+2025-0778,"Jasmine Rose T. Villanueva",BSAIS,2,1.62,"Above PHP 50,000",None,15000.00
+2025-0779,"Jericho Vince N. Dizon",BSA,3,1.99,"PHP 35,001-50,000",None,20000.00
+2025-0780,"Patricia Mae F. Reyes",BSE-ENTREP,4,2.36,"PHP 10,000-20,000",None,0.00
+2025-0781,"Miguel Alfonso B. Soriano",BSIS,1,2.73,"Above PHP 50,000",None,5000.00
+2025-0782,"Angelica Mae S. Valdez",BSCRIM,2,1.09,"PHP 10,000-20,000",Approved,0.00
+2025-0783,"Joshua Gabriel M. Navarro",BSTM,3,1.46,"Above PHP 50,000",None,15000.00
+2025-0784,"Katrina Anne E. Alvarez",BSAIS,4,1.83,"PHP 35,001-50,000",None,20000.00
+2025-0785,"Kenneth Andrei A. Aquino",BSA,1,2.20,"PHP 10,000-20,000",None,0.00
+2025-0786,"Nicole Angela R. Mercado",BSE-ENTREP,2,2.57,"Above PHP 50,000",None,5000.00
+2025-0787,"Bryan Matthew L. Mendoza",BSIS,3,2.94,"PHP 20,001-35,000",None,10000.00
+2025-0788,"Janelle Denise D. Magbanua",BSCRIM,4,1.30,"Above PHP 50,000",None,15000.00
+2025-0789,"Mark Angelo V. Aguilar",BSTM,1,1.67,"PHP 20,001-35,000",Approved,10000.00
+2025-0790,"Bea Pauline P. Torres",BSAIS,2,2.04,"PHP 10,000-20,000",Eligible,15000.00
+2025-0791,"Gabriel Lorenzo G. Cabrera",BSA,3,2.41,"Above PHP 50,000",None,5000.00
+2025-0792,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.78,"PHP 20,001-35,000",None,10000.00
+2025-0793,"Francis Xavier T. Manalo",BSIS,1,1.14,"Above PHP 50,000",None,15000.00
+2025-0794,"Maria Clara N. Bautista",BSCRIM,2,1.51,"PHP 20,001-35,000",Pending,20000.00
+2025-0795,"Rafael Luis F. Pangilinan",BSTM,3,1.88,"PHP 10,000-20,000",Pending,20000.00
+2025-0796,"Danica Marie B. Dela Cruz",BSAIS,4,2.25,"Above PHP 50,000",None,5000.00
+2025-0797,"Kevin Patrick S. Salazar",BSA,1,2.62,"PHP 20,001-35,000",None,10000.00
+2025-0798,"Stephanie Grace M. Domingo",BSE-ENTREP,2,2.99,"Below PHP 10,000",None,15000.00
+2025-0799,"John Cedric E. Ramos",BSIS,3,1.35,"PHP 20,001-35,000",Eligible,15000.00
+2025-0800,"Andrea Nicole A. Tolentino",BSCRIM,4,1.72,"Below PHP 10,000",Pending,20000.00
+2025-0801,"Christian Paul R. Garcia",BSTM,1,2.09,"Above PHP 50,000",None,5000.00
+2025-0802,"Clarisse Faye L. Evangelista",BSAIS,2,2.46,"PHP 20,001-35,000",None,10000.00
+2025-0803,"Daniel Francis D. Santos",BSA,3,2.83,"Below PHP 10,000",None,15000.00
+2025-0804,"Hannah Louise V. Pascual",BSE-ENTREP,4,1.19,"PHP 20,001-35,000",Approved,0.00
+2025-0805,"Dominic Noel P. Concepcion",BSIS,1,1.56,"Below PHP 10,000",Eligible,15000.00
+2025-0806,"Camille Joy G. Castillo",BSCRIM,2,1.93,"Above PHP 50,000",None,5000.00
+2025-0807,"Paolo Enrico C. Ocampo",BSTM,3,2.30,"PHP 20,001-35,000",None,10000.00
+2025-0808,"Alyssa Bianca T. Villanueva",BSAIS,4,2.67,"Below PHP 10,000",None,15000.00
+2025-0809,"Adrian Marco N. Dizon",BSA,1,1.03,"PHP 20,001-35,000",Pending,20000.00
+2025-0810,"Rhea Camille F. Reyes",BSE-ENTREP,2,1.40,"Below PHP 10,000",Approved,0.00
+2025-0811,"Juan Miguel B. Soriano",BSIS,3,1.77,"Above PHP 50,000",None,5000.00
+2025-0812,"Trisha Mae S. Valdez",BSCRIM,4,2.14,"PHP 20,001-35,000",Eligible,5000.00
+2025-0813,"Nathaniel Jose M. Navarro",BSTM,1,2.51,"Below PHP 10,000",None,15000.00
+2025-0814,"Sophia Isabelle E. Alvarez",BSAIS,2,2.88,"PHP 35,001-50,000",None,20000.00
+2025-0815,"Vincent Ryan A. Aquino",BSA,3,1.24,"Below PHP 10,000",Approved,0.00
+2025-0816,"Michelle Ann R. Mercado",BSE-ENTREP,4,1.61,"PHP 35,001-50,000",None,5000.00
+2025-0817,"Carlo Antonio L. Mendoza",BSIS,1,1.98,"PHP 20,001-35,000",Pending,10000.00
+2025-0818,"Jasmine Rose D. Magbanua",BSCRIM,2,2.35,"Below PHP 10,000",None,15000.00
+2025-0819,"Jericho Vince V. Aguilar",BSTM,3,2.72,"PHP 35,001-50,000",None,20000.00
+2025-0820,"Patricia Mae P. Torres",BSAIS,4,1.08,"Below PHP 10,000",Approved,0.00
+2025-0821,"Miguel Alfonso G. Cabrera",BSA,1,1.45,"PHP 35,001-50,000",None,5000.00
+2025-0822,"Angelica Mae C. Fernandez",BSE-ENTREP,2,1.82,"PHP 20,001-35,000",Eligible,15000.00
+2025-0823,"Joshua Gabriel T. Manalo",BSIS,3,2.19,"Below PHP 10,000",None,15000.00
+2025-0824,"Katrina Anne N. Bautista",BSCRIM,4,2.56,"PHP 35,001-50,000",None,20000.00
+2025-0825,"Kenneth Andrei F. Pangilinan",BSTM,1,2.93,"PHP 10,000-20,000",None,0.00
+2025-0826,"Nicole Angela B. Dela Cruz",BSAIS,2,1.29,"PHP 35,001-50,000",None,5000.00
+2025-0827,"Bryan Matthew S. Salazar",BSA,3,1.66,"PHP 10,000-20,000",Pending,20000.00
+2025-0828,"Janelle Denise M. Domingo",BSE-ENTREP,4,2.03,"Below PHP 10,000",Eligible,5000.00
+2025-0829,"Mark Angelo E. Ramos",BSIS,1,2.40,"PHP 35,001-50,000",None,20000.00
+2025-0830,"Bea Pauline A. Tolentino",BSCRIM,2,2.77,"PHP 10,000-20,000",None,0.00
+2025-0831,"Gabriel Lorenzo R. Garcia",BSTM,3,1.13,"PHP 35,001-50,000",None,5000.00
+2025-0832,"Kristine Joy L. Evangelista",BSAIS,4,1.50,"PHP 10,000-20,000",Eligible,15000.00
+2025-0833,"Francis Xavier D. Santos",BSA,1,1.87,"Below PHP 10,000",Pending,10000.00
+2025-0834,"Maria Clara V. Pascual",BSE-ENTREP,2,2.24,"PHP 35,001-50,000",None,20000.00
+2025-0835,"Rafael Luis P. Concepcion",BSIS,3,2.61,"PHP 10,000-20,000",None,0.00
+2025-0836,"Danica Marie G. Castillo",BSCRIM,4,2.98,"Above PHP 50,000",None,5000.00
+2025-0837,"Kevin Patrick C. Ocampo",BSTM,1,1.34,"PHP 10,000-20,000",Approved,0.00
+2025-0838,"Stephanie Grace T. Villanueva",BSAIS,2,1.71,"Above PHP 50,000",None,15000.00
+2025-0839,"John Cedric N. Dizon",BSA,3,2.08,"PHP 35,001-50,000",None,20000.00
+2025-0840,"Andrea Nicole F. Reyes",BSE-ENTREP,4,2.45,"PHP 10,000-20,000",None,0.00
+2025-0841,"Christian Paul B. Soriano",BSIS,1,2.82,"Above PHP 50,000",None,5000.00
+2025-0842,"Clarisse Faye S. Valdez",BSCRIM,2,1.18,"PHP 10,000-20,000",Approved,0.00
+2025-0843,"Daniel Francis M. Navarro",BSTM,3,1.55,"Above PHP 50,000",None,15000.00
+2025-0844,"Hannah Louise E. Alvarez",BSAIS,4,1.92,"PHP 35,001-50,000",None,20000.00
+2025-0845,"Dominic Noel A. Aquino",BSA,1,2.29,"PHP 10,000-20,000",None,0.00
+2025-0846,"Camille Joy R. Mercado",BSE-ENTREP,2,2.66,"Above PHP 50,000",None,5000.00
+2025-0847,"Paolo Enrico L. Mendoza",BSIS,3,1.02,"PHP 10,000-20,000",Approved,0.00
+2025-0848,"Alyssa Bianca D. Magbanua",BSCRIM,4,1.39,"Above PHP 50,000",None,15000.00
+2025-0849,"Adrian Marco V. Aguilar",BSTM,1,1.76,"PHP 35,001-50,000",None,20000.00
+2025-0850,"Rhea Camille P. Torres",BSAIS,2,2.13,"PHP 10,000-20,000",Eligible,15000.00
+2025-0851,"Juan Miguel G. Cabrera",BSA,3,2.50,"Above PHP 50,000",None,5000.00
+2025-0852,"Trisha Mae C. Fernandez",BSE-ENTREP,4,2.87,"PHP 20,001-35,000",None,10000.00
+2025-0853,"Nathaniel Jose T. Manalo",BSIS,1,1.23,"Above PHP 50,000",None,15000.00
+2025-0854,"Sophia Isabelle N. Bautista",BSCRIM,2,1.60,"PHP 20,001-35,000",Pending,20000.00
+2025-0855,"Vincent Ryan F. Pangilinan",BSTM,3,1.97,"PHP 10,000-20,000",Pending,20000.00
+2025-0856,"Michelle Ann B. Dela Cruz",BSAIS,4,2.34,"Above PHP 50,000",None,5000.00
+2025-0857,"Carlo Antonio S. Salazar",BSA,1,2.71,"PHP 20,001-35,000",None,10000.00
+2025-0858,"Jasmine Rose M. Domingo",BSE-ENTREP,2,1.07,"Above PHP 50,000",None,15000.00
+2025-0859,"Jericho Vince E. Ramos",BSIS,3,1.44,"PHP 20,001-35,000",Eligible,15000.00
+2025-0860,"Patricia Mae A. Tolentino",BSCRIM,4,1.81,"PHP 10,000-20,000",Eligible,5000.00
+2025-0861,"Miguel Alfonso R. Garcia",BSTM,1,2.18,"Above PHP 50,000",None,5000.00
+2025-0862,"Angelica Mae L. Evangelista",BSAIS,2,2.55,"PHP 20,001-35,000",None,10000.00
+2025-0863,"Joshua Gabriel D. Santos",BSA,3,2.92,"Below PHP 10,000",None,15000.00
+2025-0864,"Katrina Anne V. Pascual",BSE-ENTREP,4,1.28,"PHP 20,001-35,000",Approved,0.00
+2025-0865,"Kenneth Andrei P. Concepcion",BSIS,1,1.65,"Below PHP 10,000",Eligible,15000.00
+2025-0866,"Nicole Angela G. Castillo",BSCRIM,2,2.02,"Above PHP 50,000",None,5000.00
+2025-0867,"Bryan Matthew C. Ocampo",BSTM,3,2.39,"PHP 20,001-35,000",None,10000.00
+2025-0868,"Janelle Denise T. Villanueva",BSAIS,4,2.76,"Below PHP 10,000",None,15000.00
+2025-0869,"Mark Angelo N. Dizon",BSA,1,1.12,"PHP 20,001-35,000",Pending,20000.00
+2025-0870,"Bea Pauline F. Reyes",BSE-ENTREP,2,1.49,"Below PHP 10,000",Approved,0.00
+2025-0871,"Gabriel Lorenzo B. Soriano",BSIS,3,1.86,"Above PHP 50,000",None,5000.00
+2025-0872,"Kristine Joy S. Valdez",BSCRIM,4,2.23,"PHP 20,001-35,000",None,10000.00
+2025-0873,"Francis Xavier M. Navarro",BSTM,1,2.60,"Below PHP 10,000",None,15000.00
+2025-0874,"Maria Clara E. Alvarez",BSAIS,2,2.97,"PHP 35,001-50,000",None,20000.00
+2025-0875,"Rafael Luis A. Aquino",BSA,3,1.33,"Below PHP 10,000",Approved,0.00
+2025-0876,"Danica Marie R. Mercado",BSE-ENTREP,4,1.70,"PHP 35,001-50,000",None,5000.00
+2025-0877,"Kevin Patrick L. Mendoza",BSIS,1,2.07,"PHP 20,001-35,000",Pending,10000.00
+2025-0878,"Stephanie Grace D. Magbanua",BSCRIM,2,2.44,"Below PHP 10,000",None,15000.00
+2025-0879,"John Cedric V. Aguilar",BSTM,3,2.81,"PHP 35,001-50,000",None,20000.00
+2025-0880,"Andrea Nicole P. Torres",BSAIS,4,1.17,"Below PHP 10,000",Approved,0.00
+2025-0881,"Christian Paul G. Cabrera",BSA,1,1.54,"PHP 35,001-50,000",None,5000.00
+2025-0882,"Clarisse Faye C. Fernandez",BSE-ENTREP,2,1.91,"PHP 20,001-35,000",Eligible,15000.00
+2025-0883,"Daniel Francis T. Manalo",BSIS,3,2.28,"Below PHP 10,000",None,15000.00
+2025-0884,"Hannah Louise N. Bautista",BSCRIM,4,2.65,"PHP 35,001-50,000",None,20000.00
+2025-0885,"Dominic Noel F. Pangilinan",BSTM,1,1.01,"Below PHP 10,000",Approved,0.00
+2025-0886,"Camille Joy B. Dela Cruz",BSAIS,2,1.38,"PHP 35,001-50,000",None,5000.00
+2025-0887,"Paolo Enrico S. Salazar",BSA,3,1.75,"PHP 10,000-20,000",Pending,20000.00
+2025-0888,"Alyssa Bianca M. Domingo",BSE-ENTREP,4,2.12,"Below PHP 10,000",Eligible,5000.00
+2025-0889,"Adrian Marco E. Ramos",BSIS,1,2.49,"PHP 35,001-50,000",None,20000.00
+2025-0890,"Rhea Camille A. Tolentino",BSCRIM,2,2.86,"PHP 10,000-20,000",None,0.00
+2025-0891,"Juan Miguel R. Garcia",BSTM,3,1.22,"PHP 35,001-50,000",None,5000.00
+2025-0892,"Trisha Mae L. Evangelista",BSAIS,4,1.59,"PHP 10,000-20,000",Eligible,15000.00
+2025-0893,"Nathaniel Jose D. Santos",BSA,1,1.96,"Below PHP 10,000",Pending,10000.00
+2025-0894,"Sophia Isabelle V. Pascual",BSE-ENTREP,2,2.33,"PHP 35,001-50,000",None,20000.00
+2025-0895,"Vincent Ryan P. Concepcion",BSIS,3,2.70,"PHP 10,000-20,000",None,0.00
+2025-0896,"Michelle Ann G. Castillo",BSCRIM,4,1.06,"PHP 35,001-50,000",None,5000.00
+2025-0897,"Carlo Antonio C. Ocampo",BSTM,1,1.43,"PHP 10,000-20,000",Approved,0.00
+2025-0898,"Jasmine Rose T. Villanueva",BSAIS,2,1.80,"Below PHP 10,000",Eligible,15000.00
+2025-0899,"Jericho Vince N. Dizon",BSA,3,2.17,"PHP 35,001-50,000",None,20000.00
+2025-0900,"Patricia Mae F. Reyes",BSE-ENTREP,4,2.54,"PHP 10,000-20,000",None,0.00
+2025-0901,"Miguel Alfonso B. Soriano",BSIS,1,2.91,"Above PHP 50,000",None,5000.00
+2025-0902,"Angelica Mae S. Valdez",BSCRIM,2,1.27,"PHP 10,000-20,000",Approved,0.00
+2025-0903,"Joshua Gabriel M. Navarro",BSTM,3,1.64,"Above PHP 50,000",None,15000.00
+2025-0904,"Katrina Anne E. Alvarez",BSAIS,4,2.01,"PHP 35,001-50,000",None,20000.00
+2025-0905,"Kenneth Andrei A. Aquino",BSA,1,2.38,"PHP 10,000-20,000",None,0.00
+2025-0906,"Nicole Angela R. Mercado",BSE-ENTREP,2,2.75,"Above PHP 50,000",None,5000.00
+2025-0907,"Bryan Matthew L. Mendoza",BSIS,3,1.11,"PHP 10,000-20,000",Approved,0.00
+2025-0908,"Janelle Denise D. Magbanua",BSCRIM,4,1.48,"Above PHP 50,000",None,15000.00
+2025-0909,"Mark Angelo V. Aguilar",BSTM,1,1.85,"PHP 35,001-50,000",None,20000.00
+2025-0910,"Bea Pauline P. Torres",BSAIS,2,2.22,"PHP 10,000-20,000",None,0.00
+2025-0911,"Gabriel Lorenzo G. Cabrera",BSA,3,2.59,"Above PHP 50,000",None,5000.00
+2025-0912,"Kristine Joy C. Fernandez",BSE-ENTREP,4,2.96,"PHP 20,001-35,000",None,10000.00
+2025-0913,"Francis Xavier T. Manalo",BSIS,1,1.32,"Above PHP 50,000",None,15000.00
+2025-0914,"Maria Clara N. Bautista",BSCRIM,2,1.69,"PHP 20,001-35,000",Pending,20000.00
+2025-0915,"Rafael Luis F. Pangilinan",BSTM,3,2.06,"PHP 10,000-20,000",Pending,20000.00
+2025-0916,"Danica Marie B. Dela Cruz",BSAIS,4,2.43,"Above PHP 50,000",None,5000.00
+2025-0917,"Kevin Patrick S. Salazar",BSA,1,2.80,"PHP 20,001-35,000",None,10000.00
+2025-0918,"Stephanie Grace M. Domingo",BSE-ENTREP,2,1.16,"Above PHP 50,000",None,15000.00
+2025-0919,"John Cedric E. Ramos",BSIS,3,1.53,"PHP 20,001-35,000",Eligible,15000.00
+2025-0920,"Andrea Nicole A. Tolentino",BSCRIM,4,1.90,"PHP 10,000-20,000",Eligible,5000.00
+2025-0921,"Christian Paul R. Garcia",BSTM,1,2.27,"Above PHP 50,000",None,5000.00
+2025-0922,"Clarisse Faye L. Evangelista",BSAIS,2,2.64,"PHP 20,001-35,000",None,10000.00
+2025-0923,"Daniel Francis D. Santos",BSA,3,1.00,"Above PHP 50,000",None,15000.00
+2025-0924,"Hannah Louise V. Pascual",BSE-ENTREP,4,1.37,"PHP 20,001-35,000",Approved,0.00
+2025-0925,"Dominic Noel P. Concepcion",BSIS,1,1.74,"Below PHP 10,000",Eligible,15000.00
+2025-0926,"Camille Joy G. Castillo",BSCRIM,2,2.11,"Above PHP 50,000",None,5000.00
+2025-0927,"Paolo Enrico C. Ocampo",BSTM,3,2.48,"PHP 20,001-35,000",None,10000.00
+2025-0928,"Alyssa Bianca T. Villanueva",BSAIS,4,2.85,"Below PHP 10,000",None,15000.00
+2025-0929,"Adrian Marco N. Dizon",BSA,1,1.21,"PHP 20,001-35,000",Pending,20000.00
+2025-0930,"Rhea Camille F. Reyes",BSE-ENTREP,2,1.58,"Below PHP 10,000",Approved,0.00
+2025-0931,"Juan Miguel B. Soriano",BSIS,3,1.95,"Above PHP 50,000",None,5000.00
+2025-0932,"Trisha Mae S. Valdez",BSCRIM,4,2.32,"PHP 20,001-35,000",None,10000.00
+2025-0933,"Nathaniel Jose M. Navarro",BSTM,1,2.69,"Below PHP 10,000",None,15000.00
+2025-0934,"Sophia Isabelle E. Alvarez",BSAIS,2,1.05,"PHP 20,001-35,000",Eligible,15000.00
+2025-0935,"Vincent Ryan A. Aquino",BSA,3,1.42,"Below PHP 10,000",Approved,0.00
+2025-0936,"Michelle Ann R. Mercado",BSE-ENTREP,4,1.79,"Above PHP 50,000",None,5000.00
+2025-0937,"Carlo Antonio L. Mendoza",BSIS,1,2.16,"PHP 20,001-35,000",None,10000.00
+2025-0938,"Jasmine Rose D. Magbanua",BSCRIM,2,2.53,"Below PHP 10,000",None,15000.00
+2025-0939,"Jericho Vince V. Aguilar",BSTM,3,2.90,"PHP 35,001-50,000",None,20000.00
+2025-0940,"Patricia Mae P. Torres",BSAIS,4,1.26,"Below PHP 10,000",Approved,0.00
+2025-0941,"Miguel Alfonso G. Cabrera",BSA,1,1.63,"PHP 35,001-50,000",None,5000.00
+2025-0942,"Angelica Mae C. Fernandez",BSE-ENTREP,2,2.00,"PHP 20,001-35,000",Eligible,15000.00
+2025-0943,"Joshua Gabriel T. Manalo",BSIS,3,2.37,"Below PHP 10,000",None,15000.00
+2025-0944,"Katrina Anne N. Bautista",BSCRIM,4,2.74,"PHP 35,001-50,000",None,20000.00
+2025-0945,"Kenneth Andrei F. Pangilinan",BSTM,1,1.10,"Below PHP 10,000",Approved,0.00
+2025-0946,"Nicole Angela B. Dela Cruz",BSAIS,2,1.47,"PHP 35,001-50,000",None,5000.00
+2025-0947,"Bryan Matthew S. Salazar",BSA,3,1.84,"PHP 20,001-35,000",Pending,20000.00
+2025-0948,"Janelle Denise M. Domingo",BSE-ENTREP,4,2.21,"Below PHP 10,000",None,15000.00
+2025-0949,"Mark Angelo E. Ramos",BSIS,1,2.58,"PHP 35,001-50,000",None,20000.00
+2025-0950,"Bea Pauline A. Tolentino",BSCRIM,2,2.95,"PHP 10,000-20,000",None,0.00
+2025-0951,"Gabriel Lorenzo R. Garcia",BSTM,3,1.31,"PHP 35,001-50,000",None,5000.00
+2025-0952,"Kristine Joy L. Evangelista",BSAIS,4,1.68,"PHP 10,000-20,000",Eligible,15000.00
+2025-0953,"Francis Xavier D. Santos",BSA,1,2.05,"Below PHP 10,000",Pending,10000.00
+2025-0954,"Maria Clara V. Pascual",BSE-ENTREP,2,2.42,"PHP 35,001-50,000",None,20000.00
+2025-0955,"Rafael Luis P. Concepcion",BSIS,3,2.79,"PHP 10,000-20,000",None,0.00
+2025-0956,"Danica Marie G. Castillo",BSCRIM,4,1.15,"PHP 35,001-50,000",None,5000.00
+2025-0957,"Kevin Patrick C. Ocampo",BSTM,1,1.52,"PHP 10,000-20,000",Approved,10000.00
+2025-0958,"Stephanie Grace T. Villanueva",BSAIS,2,1.89,"Below PHP 10,000",Eligible,15000.00
+2025-0959,"John Cedric N. Dizon",BSA,3,2.26,"PHP 35,001-50,000",None,20000.00
+2025-0960,"Andrea Nicole F. Reyes",BSE-ENTREP,4,2.63,"PHP 10,000-20,000",None,0.00
+2025-0961,"Christian Paul B. Soriano",BSIS,1,3.00,"Above PHP 50,000",None,5000.00
+2025-0962,"Clarisse Faye S. Valdez",BSCRIM,2,1.36,"PHP 10,000-20,000",Approved,0.00
+2025-0963,"Daniel Francis M. Navarro",BSTM,3,1.73,"Above PHP 50,000",None,15000.00
+2025-0964,"Hannah Louise E. Alvarez",BSAIS,4,2.10,"PHP 35,001-50,000",None,20000.00
+2025-0965,"Dominic Noel A. Aquino",BSA,1,2.47,"PHP 10,000-20,000",None,0.00
+2025-0966,"Camille Joy R. Mercado",BSE-ENTREP,2,2.84,"Above PHP 50,000",None,5000.00
+2025-0967,"Paolo Enrico L. Mendoza",BSIS,3,1.20,"PHP 10,000-20,000",Approved,0.00
+2025-0968,"Alyssa Bianca D. Magbanua",BSCRIM,4,1.57,"Above PHP 50,000",None,15000.00
+2025-0969,"Adrian Marco V. Aguilar",BSTM,1,1.94,"PHP 35,001-50,000",None,20000.00
+2025-0970,"Rhea Camille P. Torres",BSAIS,2,2.31,"PHP 10,000-20,000",None,0.00
+2025-0971,"Juan Miguel G. Cabrera",BSA,3,2.68,"Above PHP 50,000",None,5000.00
+2025-0972,"Trisha Mae C. Fernandez",BSE-ENTREP,4,1.04,"PHP 10,000-20,000",Approved,0.00
+2025-0973,"Nathaniel Jose T. Manalo",BSIS,1,1.41,"Above PHP 50,000",None,15000.00
+2025-0974,"Sophia Isabelle N. Bautista",BSCRIM,2,1.78,"PHP 35,001-50,000",None,20000.00
+2025-0975,"Vincent Ryan F. Pangilinan",BSTM,3,2.15,"PHP 10,000-20,000",Pending,20000.00
+2025-0976,"Michelle Ann B. Dela Cruz",BSAIS,4,2.52,"Above PHP 50,000",None,5000.00
+2025-0977,"Carlo Antonio S. Salazar",BSA,1,2.89,"PHP 20,001-35,000",None,10000.00
+2025-0978,"Jasmine Rose M. Domingo",BSE-ENTREP,2,1.25,"Above PHP 50,000",None,15000.00
+2025-0979,"Jericho Vince E. Ramos",BSIS,3,1.62,"PHP 20,001-35,000",Eligible,15000.00
+2025-0980,"Patricia Mae A. Tolentino",BSCRIM,4,1.99,"PHP 10,000-20,000",Eligible,5000.00
+2025-0981,"Miguel Alfonso R. Garcia",BSTM,1,2.36,"Above PHP 50,000",None,5000.00
+2025-0982,"Angelica Mae L. Evangelista",BSAIS,2,2.73,"PHP 20,001-35,000",None,10000.00
+2025-0983,"Joshua Gabriel D. Santos",BSA,3,1.09,"Above PHP 50,000",None,15000.00
+2025-0984,"Katrina Anne V. Pascual",BSE-ENTREP,4,1.46,"PHP 20,001-35,000",Approved,0.00
+2025-0985,"Kenneth Andrei P. Concepcion",BSIS,1,1.83,"PHP 10,000-20,000",Pending,10000.00
+2025-0986,"Nicole Angela G. Castillo",BSCRIM,2,2.20,"Above PHP 50,000",None,5000.00
+2025-0987,"Bryan Matthew C. Ocampo",BSTM,3,2.57,"PHP 20,001-35,000",None,10000.00
+2025-0988,"Janelle Denise T. Villanueva",BSAIS,4,2.94,"Below PHP 10,000",None,15000.00
+2025-0989,"Mark Angelo N. Dizon",BSA,1,1.30,"PHP 20,001-35,000",Pending,20000.00
+2025-0990,"Bea Pauline F. Reyes",BSE-ENTREP,2,1.67,"Below PHP 10,000",Approved,0.00
+2025-0991,"Gabriel Lorenzo B. Soriano",BSIS,3,2.04,"Above PHP 50,000",None,5000.00
+2025-0992,"Kristine Joy S. Valdez",BSCRIM,4,2.41,"PHP 20,001-35,000",None,10000.00
+2025-0993,"Francis Xavier M. Navarro",BSTM,1,2.78,"Below PHP 10,000",None,15000.00
+2025-0994,"Maria Clara E. Alvarez",BSAIS,2,1.14,"PHP 20,001-35,000",Eligible,15000.00
+2025-0995,"Rafael Luis A. Aquino",BSA,3,1.51,"Below PHP 10,000",Pending,20000.00
+2025-0996,"Danica Marie R. Mercado",BSE-ENTREP,4,1.88,"Above PHP 50,000",None,5000.00
+2025-0997,"Kevin Patrick L. Mendoza",BSIS,1,2.25,"PHP 20,001-35,000",None,10000.00
+2025-0998,"Stephanie Grace D. Magbanua",BSCRIM,2,2.62,"Below PHP 10,000",None,15000.00
+2025-0999,"John Cedric V. Aguilar",BSTM,3,2.99,"PHP 35,001-50,000",None,20000.00
+2025-1000,"Andrea Nicole P. Torres",BSAIS,4,1.35,"Below PHP 10,000",Approved,0.00
