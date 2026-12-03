@@ -12,9 +12,11 @@ View your app in AI Studio: https://ai.studio/apps/b0814d7f-0982-4c72-b5c1-0ed11
 
 **Prerequisites:**  Node.js
 
+npm install
+npm run dev
+npx kill-port 30000
+y
+npm run dev
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+ttp://0.0.0.0:3000
+change into localhost
